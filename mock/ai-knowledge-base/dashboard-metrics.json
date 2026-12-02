@@ -1,0 +1,29 @@
+{
+  "metrics": [
+    {
+      "label": "Published articles",
+      "value": "41",
+      "hint": "Across 3 spaces"
+    },
+    {
+      "label": "Open gaps",
+      "value": "7",
+      "hint": "Unanswered clusters"
+    },
+    {
+      "label": "Helpful rate",
+      "value": "86%",
+      "hint": "Last 30 days"
+    },
+    {
+      "label": "Stale sources",
+      "value": "4",
+      "hint": "Need a refresh"
+    },
+    {
+      "label": "Fixtures",
+      "value": "1.1",
+      "hint": "Dataset"
+    }
+  ]
+}
