@@ -1,0 +1,10 @@
+{
+  "plans": [
+    {
+      "id": "light_coastal",
+      "projectId": "proj_coastal_living",
+      "kelvin": 3000,
+      "fixtureCount": 6
+    }
+  ]
+}

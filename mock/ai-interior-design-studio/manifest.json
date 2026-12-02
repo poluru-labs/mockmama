@@ -1,82 +1,98 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Fixture JSON for AI Interior Design Studio \u2014 mirrors agents, dashboard metrics, mock chat behavior, and design flow (brief \u2192 moodboard \u2192 layout \u2192 shopping \u2192 styling).",
   "files": [
     {
-      "path": "app.json",
-      "entity": "application metadata"
-    },
-    {
-      "path": "workspace.json",
-      "entity": "workspace / tenant"
+      "path": "activity.json",
+      "entity": "activity"
     },
     {
       "path": "agents.json",
-      "entity": "AiAgent[] (MOCK_AGENTS)"
+      "entity": "agents"
     },
     {
-      "path": "dashboard-metrics.json",
-      "entity": "dashboard hero metrics"
-    },
-    {
-      "path": "projects.json",
-      "entity": "client design projects"
-    },
-    {
-      "path": "design-briefs.json",
-      "entity": "structured briefs (Brief Intake)"
-    },
-    {
-      "path": "moodboards.json",
-      "entity": "palettes and refs (Moodboard Composer)"
-    },
-    {
-      "path": "layouts.json",
-      "entity": "furniture flow and floorplan hints"
-    },
-    {
-      "path": "shopping-lists.json",
-      "entity": "SKUs and budgets (Shopping List Builder)"
-    },
-    {
-      "path": "styling-notes.json",
-      "entity": "lighting and accents (Room Stylist)"
-    },
-    {
-      "path": "chat-sessions.json",
-      "entity": "ChatSession samples"
+      "path": "app.json",
+      "entity": "app"
     },
     {
       "path": "chat-completions.json",
-      "entity": "ChatCompletionRequest/Response per agent category"
+      "entity": "chat completions"
     },
     {
-      "path": "material-samples.json",
-      "entity": "material swatches"
+      "path": "chat-sessions.json",
+      "entity": "chat sessions"
     },
     {
-      "path": "users.json",
-      "entity": "team users"
+      "path": "contractor-quotes.json",
+      "entity": "contractor quotes"
     },
     {
-      "path": "navigation.json",
-      "entity": "primary nav"
-    },
-    {
-      "path": "settings.json",
-      "entity": "workspace settings"
+      "path": "dashboard-metrics.json",
+      "entity": "dashboard metrics"
     },
     {
       "path": "dashboard-overview.json",
-      "entity": "dashboard summary"
+      "entity": "dashboard overview"
     },
     {
-      "path": "activity.json",
-      "entity": "audit activity"
+      "path": "design-briefs.json",
+      "entity": "design briefs"
+    },
+    {
+      "path": "layouts.json",
+      "entity": "layouts"
+    },
+    {
+      "path": "lighting-plans.json",
+      "entity": "lighting plans"
+    },
+    {
+      "path": "material-samples.json",
+      "entity": "material samples"
+    },
+    {
+      "path": "moodboards.json",
+      "entity": "moodboards"
+    },
+    {
+      "path": "navigation.json",
+      "entity": "navigation"
     },
     {
       "path": "notifications.json",
-      "entity": "in-app notifications"
+      "entity": "notifications"
+    },
+    {
+      "path": "projects.json",
+      "entity": "projects"
+    },
+    {
+      "path": "render-previews.json",
+      "entity": "render previews"
+    },
+    {
+      "path": "room-measurements.json",
+      "entity": "room measurements"
+    },
+    {
+      "path": "settings.json",
+      "entity": "settings"
+    },
+    {
+      "path": "shopping-lists.json",
+      "entity": "shopping lists"
+    },
+    {
+      "path": "styling-notes.json",
+      "entity": "styling notes"
+    },
+    {
+      "path": "users.json",
+      "entity": "users"
+    },
+    {
+      "path": "workspace.json",
+      "entity": "workspace"
     }
   ]
 }

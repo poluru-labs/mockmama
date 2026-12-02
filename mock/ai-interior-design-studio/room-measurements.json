@@ -1,0 +1,10 @@
+{
+  "rooms": [
+    {
+      "id": "rm_living",
+      "projectId": "proj_coastal_living",
+      "widthFt": 18,
+      "lengthFt": 22
+    }
+  ]
+}
