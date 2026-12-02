@@ -1,0 +1,12 @@
+{
+  "workspace": {
+    "id": "ws_platform_001",
+    "name": "Poluru Labs Demo",
+    "slug": "poluru-demo",
+    "timezone": "America/Chicago",
+    "plan": "enterprise",
+    "seatsUsed": 18,
+    "seatsTotal": 25,
+    "status": "active"
+  }
+}

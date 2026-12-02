@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "user_platform_001",
+      "name": "Admin Demo",
+      "email": "admin@poluru-demo.example.com",
+      "role": "admin",
+      "avatar": "https://picsum.photos/seed/platform-u1/200/200",
+      "status": "active"
+    },
+    {
+      "id": "user_platform_002",
+      "name": "Builder Demo",
+      "email": "builder@poluru-demo.example.com",
+      "role": "member",
+      "avatar": "https://picsum.photos/seed/platform-u2/200/200",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "settings": {
+    "workspaceId": "ws_platform_001",
+    "branding": {
+      "logoUrl": "https://picsum.photos/seed/platform-logo/320/80",
+      "accentColor": "#E50046"
+    },
+    "dataResidency": "us-central",
+    "auditRetentionDays": 90
+  }
+}

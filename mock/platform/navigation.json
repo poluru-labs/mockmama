@@ -1,0 +1,8 @@
+{
+  "navigation": [
+    { "id": "nav_overview", "label": "Overview", "route": "/platform", "icon": "layout-dashboard" },
+    { "id": "nav_usage", "label": "Usage", "route": "/platform/usage", "icon": "gauge" },
+    { "id": "nav_flags", "label": "Flags", "route": "/platform/flags", "icon": "flag" },
+    { "id": "nav_integrations", "label": "Integrations", "route": "/platform/integrations", "icon": "plug" }
+  ]
+}
