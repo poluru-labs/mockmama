@@ -1,94 +1,110 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Fixture JSON for AI Interview Coach \u2014 mirrors agents, dashboard metrics, mock chat behavior, and coaching entities (drills, STAR, recordings, company packs).",
   "files": [
     {
-      "path": "app.json",
-      "entity": "application metadata"
-    },
-    {
-      "path": "workspace.json",
-      "entity": "workspace / tenant"
+      "path": "activity.json",
+      "entity": "activity"
     },
     {
       "path": "agents.json",
-      "entity": "AiAgent[] (MOCK_AGENTS)"
+      "entity": "agents"
     },
     {
-      "path": "dashboard-metrics.json",
-      "entity": "dashboard hero metrics"
-    },
-    {
-      "path": "learner-profile.json",
-      "entity": "practice learner context"
-    },
-    {
-      "path": "company-packs.json",
-      "entity": "employer rubrics and values"
-    },
-    {
-      "path": "question-bank.json",
-      "entity": "role question banks"
-    },
-    {
-      "path": "practice-sessions.json",
-      "entity": "completed practice sessions"
+      "path": "app.json",
+      "entity": "app"
     },
     {
       "path": "behavioral-drills.json",
-      "entity": "scenarios and follow-ups"
-    },
-    {
-      "path": "technical-drills.json",
-      "entity": "hints and design prompts"
-    },
-    {
-      "path": "star-feedback.json",
-      "entity": "STAR scores and rewrites"
-    },
-    {
-      "path": "recordings.json",
-      "entity": "recording summaries"
-    },
-    {
-      "path": "session-recaps.json",
-      "entity": "gaps and drill plans"
-    },
-    {
-      "path": "chat-sessions.json",
-      "entity": "ChatSession samples"
+      "entity": "behavioral drills"
     },
     {
       "path": "chat-completions.json",
-      "entity": "ChatCompletionRequest/Response per agent category"
+      "entity": "chat completions"
+    },
+    {
+      "path": "chat-sessions.json",
+      "entity": "chat sessions"
     },
     {
       "path": "coaching-queue.json",
-      "entity": "coach follow-ups"
+      "entity": "coaching queue"
     },
     {
-      "path": "users.json",
-      "entity": "team users"
+      "path": "company-packs.json",
+      "entity": "company packs"
     },
     {
-      "path": "navigation.json",
-      "entity": "primary nav"
-    },
-    {
-      "path": "settings.json",
-      "entity": "workspace settings"
+      "path": "dashboard-metrics.json",
+      "entity": "dashboard metrics"
     },
     {
       "path": "dashboard-overview.json",
-      "entity": "dashboard summary"
+      "entity": "dashboard overview"
     },
     {
-      "path": "activity.json",
-      "entity": "audit activity"
+      "path": "employer-packs.json",
+      "entity": "employer packs"
+    },
+    {
+      "path": "feedback-timeline.json",
+      "entity": "feedback timeline"
+    },
+    {
+      "path": "learner-profile.json",
+      "entity": "learner profile"
+    },
+    {
+      "path": "mock-interviews.json",
+      "entity": "mock interviews"
+    },
+    {
+      "path": "navigation.json",
+      "entity": "navigation"
     },
     {
       "path": "notifications.json",
-      "entity": "in-app notifications"
+      "entity": "notifications"
+    },
+    {
+      "path": "practice-sessions.json",
+      "entity": "practice sessions"
+    },
+    {
+      "path": "question-bank.json",
+      "entity": "question bank"
+    },
+    {
+      "path": "recordings.json",
+      "entity": "recordings"
+    },
+    {
+      "path": "rubric-scores.json",
+      "entity": "rubric scores"
+    },
+    {
+      "path": "session-recaps.json",
+      "entity": "session recaps"
+    },
+    {
+      "path": "settings.json",
+      "entity": "settings"
+    },
+    {
+      "path": "star-feedback.json",
+      "entity": "star feedback"
+    },
+    {
+      "path": "technical-drills.json",
+      "entity": "technical drills"
+    },
+    {
+      "path": "users.json",
+      "entity": "users"
+    },
+    {
+      "path": "workspace.json",
+      "entity": "workspace"
     }
   ]
 }

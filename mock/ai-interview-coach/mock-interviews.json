@@ -1,0 +1,10 @@
+{
+  "interviews": [
+    {
+      "id": "mock_staff_eng",
+      "track": "behavioral",
+      "durationMin": 30,
+      "status": "scheduled"
+    }
+  ]
+}

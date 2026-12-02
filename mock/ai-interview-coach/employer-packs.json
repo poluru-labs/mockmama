@@ -1,0 +1,9 @@
+{
+  "packs": [
+    {
+      "id": "pack_faang_loop",
+      "name": "Big tech loop",
+      "questionCount": 12
+    }
+  ]
+}
