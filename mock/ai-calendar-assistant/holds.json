@@ -1,0 +1,32 @@
+{
+  "holds": [
+    {
+      "id": "hold_roadmap",
+      "eventId": "evt_q2_roadmap",
+      "ownerId": "user_slotline_001",
+      "status": "held",
+      "expiresAt": "2026-11-20T16:00:00.000Z"
+    },
+    {
+      "id": "hold_crit",
+      "eventId": "evt_design_crit",
+      "ownerId": "user_slotline_002",
+      "status": "pending",
+      "expiresAt": "2026-11-19T14:00:00.000Z"
+    },
+    {
+      "id": "hold_1on1",
+      "eventId": "evt_1on1",
+      "ownerId": "user_slotline_001",
+      "status": "confirmed",
+      "expiresAt": null
+    },
+    {
+      "id": "hold_demo",
+      "eventId": "evt_cancelled",
+      "ownerId": "user_slotline_002",
+      "status": "expired",
+      "expiresAt": "2026-11-11T17:00:00.000Z"
+    }
+  ]
+}

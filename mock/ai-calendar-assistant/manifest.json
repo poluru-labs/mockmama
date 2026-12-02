@@ -27,6 +27,10 @@
       "entity": "chat sessions"
     },
     {
+      "path": "conflicts.json",
+      "entity": "conflicts"
+    },
+    {
       "path": "dashboard-overview.json",
       "entity": "dashboard overview"
     },
@@ -39,12 +43,20 @@
       "entity": "focus blocks"
     },
     {
+      "path": "holds.json",
+      "entity": "holds"
+    },
+    {
       "path": "navigation.json",
       "entity": "navigation"
     },
     {
       "path": "notifications.json",
       "entity": "notifications"
+    },
+    {
+      "path": "reminders.json",
+      "entity": "reminders"
     },
     {
       "path": "settings.json",

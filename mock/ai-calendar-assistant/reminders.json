@@ -1,0 +1,32 @@
+{
+  "reminders": [
+    {
+      "id": "rem_roadmap",
+      "eventId": "evt_q2_roadmap",
+      "offsetMinutes": 30,
+      "channel": "email",
+      "status": "scheduled"
+    },
+    {
+      "id": "rem_crit",
+      "eventId": "evt_design_crit",
+      "offsetMinutes": 10,
+      "channel": "push",
+      "status": "scheduled"
+    },
+    {
+      "id": "rem_1on1",
+      "eventId": "evt_1on1",
+      "offsetMinutes": 0,
+      "channel": "push",
+      "status": "sent"
+    },
+    {
+      "id": "rem_demo",
+      "eventId": "evt_cancelled",
+      "offsetMinutes": 15,
+      "channel": "email",
+      "status": "cancelled"
+    }
+  ]
+}

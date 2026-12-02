@@ -1,0 +1,37 @@
+{
+  "conflicts": [
+    {
+      "id": "con_demo",
+      "eventIds": [
+        "evt_design_crit",
+        "evt_cancelled"
+      ],
+      "status": "resolved",
+      "proposal": "Keep the critique. The demo is already cancelled."
+    },
+    {
+      "id": "con_focus",
+      "eventIds": [
+        "evt_1on1"
+      ],
+      "status": "open",
+      "proposal": "Move the 1:1 30 minutes later to clear Chris's focus block."
+    },
+    {
+      "id": "con_roadmap",
+      "eventIds": [
+        "evt_q2_roadmap"
+      ],
+      "status": "clear",
+      "proposal": "No overlap with focus time."
+    },
+    {
+      "id": "con_ignored",
+      "eventIds": [
+        "evt_cancelled"
+      ],
+      "status": "dismissed",
+      "proposal": "Cancelled events are ignored."
+    }
+  ]
+}
