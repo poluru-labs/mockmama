@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "id": "src_course_page",
+      "articleId": "art_onboarding_path",
+      "kind": "url",
+      "title": "Learning catalog",
+      "status": "fresh",
+      "checkedAt": "2026-11-18T10:00:00.000Z"
+    },
+    {
+      "id": "src_figma_notes",
+      "articleId": "art_palette_a11y",
+      "kind": "file",
+      "title": "Palette notes",
+      "status": "stale",
+      "checkedAt": "2026-09-02T10:00:00.000Z"
+    },
+    {
+      "id": "src_ticket_export",
+      "articleId": "art_refund_macro",
+      "kind": "ticket",
+      "title": "Refund thread export",
+      "status": "fresh",
+      "checkedAt": "2026-11-16T09:00:00.000Z"
+    },
+    {
+      "id": "src_missing",
+      "articleId": null,
+      "kind": "url",
+      "title": "Broken handbook link",
+      "status": "missing",
+      "checkedAt": "2026-11-12T08:00:00.000Z"
+    }
+  ]
+}

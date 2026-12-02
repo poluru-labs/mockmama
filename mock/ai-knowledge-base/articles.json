@@ -1,0 +1,40 @@
+{
+  "articles": [
+    {
+      "id": "art_onboarding_path",
+      "spaceId": "space_people",
+      "courseId": "course-001",
+      "title": "Start the data literacy course",
+      "status": "published",
+      "ownerId": "user_lorewell_001",
+      "updatedAt": "2026-11-18T11:00:00.000Z"
+    },
+    {
+      "id": "art_palette_a11y",
+      "spaceId": "space_product",
+      "courseId": null,
+      "title": "Command palette accessibility checklist",
+      "status": "in_review",
+      "ownerId": "user_lorewell_002",
+      "updatedAt": "2026-11-17T15:12:00.000Z"
+    },
+    {
+      "id": "art_refund_macro",
+      "spaceId": "space_support",
+      "courseId": null,
+      "title": "Refund exception macro",
+      "status": "draft",
+      "ownerId": "user_lorewell_002",
+      "updatedAt": "2026-11-16T09:40:00.000Z"
+    },
+    {
+      "id": "art_old_launch",
+      "spaceId": "space_archive",
+      "courseId": null,
+      "title": "2024 launch FAQ",
+      "status": "archived",
+      "ownerId": "user_lorewell_001",
+      "updatedAt": "2026-01-04T12:00:00.000Z"
+    }
+  ]
+}

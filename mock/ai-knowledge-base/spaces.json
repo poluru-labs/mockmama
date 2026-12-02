@@ -1,0 +1,32 @@
+{
+  "spaces": [
+    {
+      "id": "space_people",
+      "name": "People ops",
+      "visibility": "internal",
+      "articleCount": 12,
+      "status": "active"
+    },
+    {
+      "id": "space_product",
+      "name": "Product",
+      "visibility": "internal",
+      "articleCount": 28,
+      "status": "active"
+    },
+    {
+      "id": "space_support",
+      "name": "Support macros",
+      "visibility": "restricted",
+      "articleCount": 9,
+      "status": "active"
+    },
+    {
+      "id": "space_archive",
+      "name": "2024 launch notes",
+      "visibility": "internal",
+      "articleCount": 4,
+      "status": "archived"
+    }
+  ]
+}

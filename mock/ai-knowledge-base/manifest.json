@@ -15,6 +15,10 @@
       "entity": "app"
     },
     {
+      "path": "articles.json",
+      "entity": "articles"
+    },
+    {
       "path": "chat-completions.json",
       "entity": "chat completions"
     },
@@ -37,6 +41,14 @@
     {
       "path": "settings.json",
       "entity": "settings"
+    },
+    {
+      "path": "sources.json",
+      "entity": "sources"
+    },
+    {
+      "path": "spaces.json",
+      "entity": "spaces"
     },
     {
       "path": "users.json",
