@@ -1,0 +1,12 @@
+{
+  "workspace": {
+    "id": "ws_documents_001",
+    "name": "Parchment",
+    "slug": "parchment",
+    "timezone": "America/Chicago",
+    "plan": "team",
+    "seatsUsed": 6,
+    "seatsTotal": 15,
+    "status": "active"
+  }
+}

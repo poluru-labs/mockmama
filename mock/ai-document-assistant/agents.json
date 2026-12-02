@@ -1,0 +1,46 @@
+{
+  "agents": [
+    {
+      "id": "agent_draft",
+      "name": "Clause Drafter",
+      "description": "Fills a template with the values from the linked contract.",
+      "model": "gpt-4.1-mini",
+      "status": "active",
+      "category": "draft",
+      "promptVersion": "2026.11.3",
+      "tools": [
+        "template.fill",
+        "clause.insert"
+      ],
+      "updatedAt": "2026-11-18T12:40:00.000Z"
+    },
+    {
+      "id": "agent_compare",
+      "name": "Version Compare",
+      "description": "Explains what changed between two versions.",
+      "model": "gpt-4.1-mini",
+      "status": "active",
+      "category": "compare",
+      "promptVersion": "2026.10.2",
+      "tools": [
+        "diff.explain",
+        "risk.tag"
+      ],
+      "updatedAt": "2026-11-17T16:00:00.000Z"
+    },
+    {
+      "id": "agent_sign",
+      "name": "Send for Signature",
+      "description": "Prepares a signature packet. Waiting on legal review of the cover note.",
+      "model": "gpt-4.1-mini",
+      "status": "draft",
+      "category": "sign",
+      "promptVersion": "2026.11.0-rc",
+      "tools": [
+        "packet.build",
+        "signer.route"
+      ],
+      "updatedAt": "2026-11-11T11:11:00.000Z"
+    }
+  ]
+}

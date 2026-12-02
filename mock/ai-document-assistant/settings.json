@@ -1,0 +1,9 @@
+{
+  "settings": {
+    "workspaceId": "ws_documents_001",
+    "branding": {
+      "logoUrl": "https://picsum.photos/seed/parchment-logo/320/80",
+      "accentColor": "#B45309"
+    }
+  }
+}

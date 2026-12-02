@@ -1,0 +1,31 @@
+{
+  "samplesByCategory": {
+    "compare": {
+      "request": {
+        "agentId": "agent_compare",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Explain the redlines."
+          }
+        ],
+        "model": "gpt-4.1-mini",
+        "stream": false
+      },
+      "response": {
+        "message": {
+          "id": "m1",
+          "role": "assistant",
+          "content": "Version Compare \u2014 one material clause, two wording nits.",
+          "createdAt": "2026-11-18T13:16:00.000Z",
+          "model": "gpt-4.1-mini"
+        },
+        "usage": {
+          "promptTokens": 22,
+          "completionTokens": 19,
+          "totalTokens": 41
+        }
+      }
+    }
+  }
+}

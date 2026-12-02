@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "user_parchment_001",
+      "name": "Amelia Brooks",
+      "email": "amelia.brooks@parchment.example.com",
+      "role": "admin",
+      "avatar": "https://picsum.photos/seed/parchment-u1/200/200",
+      "status": "active"
+    },
+    {
+      "id": "user_parchment_002",
+      "name": "Hugo Martins",
+      "email": "hugo.martins@parchment.example.com",
+      "role": "member",
+      "avatar": "https://picsum.photos/seed/parchment-u2/200/200",
+      "status": "active"
+    }
+  ]
+}

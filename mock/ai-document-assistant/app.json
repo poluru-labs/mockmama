@@ -1,0 +1,16 @@
+{
+  "slug": "ai-document-assistant",
+  "name": "AI Document Assistant",
+  "tagline": "Draft, compare, and send documents with a review trail.",
+  "brandColor": "#B45309",
+  "defaultModel": "gpt-4.1-mini",
+  "apiBaseUrl": "http://localhost:8080/api/v1",
+  "storageKeys": {
+    "activeAgentId": "parchment:active-agent"
+  },
+  "workspaceId": "ws_documents_001",
+  "features": {
+    "redlines": true,
+    "signatures": true
+  }
+}

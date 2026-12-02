@@ -1,0 +1,25 @@
+{
+  "sessions": [
+    {
+      "id": "sess_vendor",
+      "title": "Compare vendor SaaS versions",
+      "updatedAt": "2026-11-18T13:15:00.000Z",
+      "agentId": "agent_compare",
+      "messages": [
+        {
+          "id": "msg_001",
+          "role": "user",
+          "content": "What changed in the vendor SaaS document since yesterday?",
+          "createdAt": "2026-11-18T13:12:00.000Z"
+        },
+        {
+          "id": "msg_002",
+          "role": "assistant",
+          "content": "Version Compare \u2014 liability cap moved to 12 months of fees. The draft still links to contract ctr_vendor_saas_2026_014.",
+          "createdAt": "2026-11-18T13:15:00.000Z",
+          "model": "gpt-4.1-mini"
+        }
+      ]
+    }
+  ]
+}
