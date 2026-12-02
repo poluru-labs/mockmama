@@ -1,0 +1,29 @@
+{
+  "metrics": [
+    {
+      "label": "Active channels",
+      "value": "4",
+      "hint": "Including muted"
+    },
+    {
+      "label": "Unread mentions",
+      "value": "2",
+      "hint": "For Noah"
+    },
+    {
+      "label": "Open flags",
+      "value": "1",
+      "hint": "Needs a moderator"
+    },
+    {
+      "label": "Threads summarized",
+      "value": "11",
+      "hint": "Today"
+    },
+    {
+      "label": "Fixtures",
+      "value": "1.1",
+      "hint": "Dataset"
+    }
+  ]
+}
