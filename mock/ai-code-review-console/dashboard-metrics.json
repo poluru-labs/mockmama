@@ -1,0 +1,29 @@
+{
+  "metrics": [
+    {
+      "label": "Open reviews",
+      "value": "4",
+      "hint": "Needs a human"
+    },
+    {
+      "label": "Blocking findings",
+      "value": "1",
+      "hint": "Secrets policy"
+    },
+    {
+      "label": "Median review",
+      "value": "6h",
+      "hint": "Last 14 days"
+    },
+    {
+      "label": "Suggestions applied",
+      "value": "18",
+      "hint": "This month"
+    },
+    {
+      "label": "Fixtures",
+      "value": "1.1",
+      "hint": "Dataset"
+    }
+  ]
+}
