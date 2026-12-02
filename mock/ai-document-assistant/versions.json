@@ -1,0 +1,36 @@
+{
+  "versions": [
+    {
+      "id": "ver_vendor_3",
+      "documentId": "doc_vendor_saas",
+      "number": 3,
+      "status": "current",
+      "authorId": "user_parchment_001",
+      "createdAt": "2026-11-18T13:00:00.000Z"
+    },
+    {
+      "id": "ver_vendor_2",
+      "documentId": "doc_vendor_saas",
+      "number": 2,
+      "status": "superseded",
+      "authorId": "user_parchment_002",
+      "createdAt": "2026-11-17T18:10:00.000Z"
+    },
+    {
+      "id": "ver_dpa_1",
+      "documentId": "doc_dpa",
+      "number": 1,
+      "status": "draft",
+      "authorId": "user_parchment_002",
+      "createdAt": "2026-11-17T10:20:00.000Z"
+    },
+    {
+      "id": "ver_nda_1",
+      "documentId": "doc_nda",
+      "number": 1,
+      "status": "sent",
+      "authorId": "user_parchment_001",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    }
+  ]
+}

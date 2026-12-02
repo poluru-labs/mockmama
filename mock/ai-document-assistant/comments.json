@@ -1,0 +1,36 @@
+{
+  "comments": [
+    {
+      "id": "cmt_cap",
+      "documentId": "doc_vendor_saas",
+      "versionId": "ver_vendor_3",
+      "authorId": "user_parchment_002",
+      "status": "open",
+      "body": "Confirm the liability cap with finance."
+    },
+    {
+      "id": "cmt_dpa",
+      "documentId": "doc_dpa",
+      "versionId": "ver_dpa_1",
+      "authorId": "user_parchment_001",
+      "status": "open",
+      "body": "Subprocessor list is still a placeholder."
+    },
+    {
+      "id": "cmt_nda",
+      "documentId": "doc_nda",
+      "versionId": "ver_nda_1",
+      "authorId": "user_parchment_002",
+      "status": "resolved",
+      "body": "Term is two years. Looks right."
+    },
+    {
+      "id": "cmt_old",
+      "documentId": "doc_old_order",
+      "versionId": null,
+      "authorId": "user_parchment_001",
+      "status": "outdated",
+      "body": "Voided with the 2025 order."
+    }
+  ]
+}
