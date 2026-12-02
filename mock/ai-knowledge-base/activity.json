@@ -1,0 +1,12 @@
+{
+  "activity": [
+    {
+      "id": "act_001",
+      "actorId": "user_lorewell_001",
+      "verb": "updated",
+      "objectType": "workspace",
+      "objectId": "ws_knowledge_001",
+      "occurredAt": "2026-11-18T15:00:00.000Z"
+    }
+  ]
+}

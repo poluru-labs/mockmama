@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "user_lorewell_001",
+      "name": "Priya Shah",
+      "email": "priya.shah@lorewell.example.com",
+      "role": "admin",
+      "avatar": "https://picsum.photos/seed/lorewell-u1/200/200",
+      "status": "active"
+    },
+    {
+      "id": "user_lorewell_002",
+      "name": "Jonah Ellis",
+      "email": "jonah.ellis@lorewell.example.com",
+      "role": "member",
+      "avatar": "https://picsum.photos/seed/lorewell-u2/200/200",
+      "status": "active"
+    }
+  ]
+}

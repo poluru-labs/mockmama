@@ -1,0 +1,31 @@
+{
+  "samplesByCategory": {
+    "answer": {
+      "request": {
+        "agentId": "agent_answer",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Answer with citations."
+          }
+        ],
+        "model": "gpt-4.1-mini",
+        "stream": false
+      },
+      "response": {
+        "message": {
+          "id": "m1",
+          "role": "assistant",
+          "content": "Answer Drafter \u2014 two sources, one stale citation flagged.",
+          "createdAt": "2026-11-18T11:22:00.000Z",
+          "model": "gpt-4.1-mini"
+        },
+        "usage": {
+          "promptTokens": 20,
+          "completionTokens": 22,
+          "totalTokens": 42
+        }
+      }
+    }
+  }
+}

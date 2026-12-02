@@ -1,0 +1,25 @@
+{
+  "sessions": [
+    {
+      "id": "sess_onboarding",
+      "title": "Draft onboarding answer",
+      "updatedAt": "2026-11-18T11:20:00.000Z",
+      "agentId": "agent_answer",
+      "messages": [
+        {
+          "id": "msg_001",
+          "role": "user",
+          "content": "How does a new hire start the data literacy course?",
+          "createdAt": "2026-11-18T11:18:00.000Z"
+        },
+        {
+          "id": "msg_002",
+          "role": "assistant",
+          "content": "Answer Drafter \u2014 enroll in course-001, then open the first lesson from the learning home.",
+          "createdAt": "2026-11-18T11:20:00.000Z",
+          "model": "gpt-4.1-mini"
+        }
+      ]
+    }
+  ]
+}

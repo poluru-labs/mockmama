@@ -1,0 +1,46 @@
+{
+  "agents": [
+    {
+      "id": "agent_answer",
+      "name": "Answer Drafter",
+      "description": "Writes a short answer and attaches the sources it used.",
+      "model": "gpt-4.1-mini",
+      "status": "active",
+      "category": "answer",
+      "promptVersion": "2026.11.2",
+      "tools": [
+        "article.search",
+        "cite.attach"
+      ],
+      "updatedAt": "2026-11-18T14:10:00.000Z"
+    },
+    {
+      "id": "agent_gap",
+      "name": "Gap Finder",
+      "description": "Clusters unanswered questions into article requests.",
+      "model": "gpt-4.1-mini",
+      "status": "active",
+      "category": "gaps",
+      "promptVersion": "2026.10.1",
+      "tools": [
+        "question.cluster",
+        "gap.open"
+      ],
+      "updatedAt": "2026-11-16T10:00:00.000Z"
+    },
+    {
+      "id": "agent_editor",
+      "name": "Style Editor",
+      "description": "Aligns drafts to the workspace style guide.",
+      "model": "gpt-4.1-mini",
+      "status": "draft",
+      "category": "edit",
+      "promptVersion": "2026.11.0-rc",
+      "tools": [
+        "style.lint",
+        "link.check"
+      ],
+      "updatedAt": "2026-11-15T08:30:00.000Z"
+    }
+  ]
+}
