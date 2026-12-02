@@ -1,0 +1,36 @@
+{
+  "focusBlocks": [
+    {
+      "id": "focus_elena_am",
+      "calendarId": "cal_elena",
+      "weekday": "tue",
+      "start": "09:00",
+      "end": "11:30",
+      "status": "active"
+    },
+    {
+      "id": "focus_chris_pm",
+      "calendarId": "cal_chris",
+      "weekday": "wed",
+      "start": "13:00",
+      "end": "16:00",
+      "status": "active"
+    },
+    {
+      "id": "focus_team_fri",
+      "calendarId": "cal_team",
+      "weekday": "fri",
+      "start": "15:00",
+      "end": "17:00",
+      "status": "paused"
+    },
+    {
+      "id": "focus_old",
+      "calendarId": "cal_old",
+      "weekday": "mon",
+      "start": "08:00",
+      "end": "09:00",
+      "status": "expired"
+    }
+  ]
+}

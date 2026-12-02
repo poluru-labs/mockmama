@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "id": "evt_q2_roadmap",
+      "calendarId": "cal_team",
+      "meetingId": "mtg_q2_roadmap",
+      "title": "Q2 roadmap review",
+      "start": "2026-11-24T16:00:00.000Z",
+      "end": "2026-11-24T16:45:00.000Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "evt_design_crit",
+      "calendarId": "cal_elena",
+      "meetingId": null,
+      "title": "Design critique",
+      "start": "2026-11-19T15:00:00.000Z",
+      "end": "2026-11-19T15:30:00.000Z",
+      "status": "tentative"
+    },
+    {
+      "id": "evt_1on1",
+      "calendarId": "cal_chris",
+      "meetingId": null,
+      "title": "Chris / Elena",
+      "start": "2026-11-20T18:00:00.000Z",
+      "end": "2026-11-20T18:25:00.000Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "evt_cancelled",
+      "calendarId": "cal_team",
+      "meetingId": null,
+      "title": "Vendor demo",
+      "start": "2026-11-21T17:00:00.000Z",
+      "end": "2026-11-21T17:45:00.000Z",
+      "status": "cancelled"
+    }
+  ]
+}

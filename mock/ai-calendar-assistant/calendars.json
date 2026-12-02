@@ -1,0 +1,32 @@
+{
+  "calendars": [
+    {
+      "id": "cal_elena",
+      "ownerId": "user_slotline_001",
+      "name": "Elena",
+      "timezone": "America/Chicago",
+      "status": "active"
+    },
+    {
+      "id": "cal_chris",
+      "ownerId": "user_slotline_002",
+      "name": "Chris",
+      "timezone": "America/Los_Angeles",
+      "status": "active"
+    },
+    {
+      "id": "cal_team",
+      "ownerId": "user_slotline_001",
+      "name": "Product reviews",
+      "timezone": "America/Chicago",
+      "status": "shared"
+    },
+    {
+      "id": "cal_old",
+      "ownerId": "user_slotline_002",
+      "name": "Conference travel 2025",
+      "timezone": "America/Chicago",
+      "status": "archived"
+    }
+  ]
+}
