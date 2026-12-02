@@ -1,0 +1,44 @@
+{
+  "messages": [
+    {
+      "id": "msg_launch_1",
+      "channelId": "chan_launch",
+      "authorId": "user_threadly_001",
+      "body": "Ship window is Thursday 10:00 America/Chicago.",
+      "status": "sent",
+      "createdAt": "2026-11-18T15:01:00.000Z"
+    },
+    {
+      "id": "msg_launch_2",
+      "channelId": "chan_launch",
+      "authorId": "user_threadly_002",
+      "body": "Badge copy is still with brand.",
+      "status": "sent",
+      "createdAt": "2026-11-18T15:06:00.000Z"
+    },
+    {
+      "id": "msg_design_1",
+      "channelId": "chan_design",
+      "authorId": "user_threadly_002",
+      "body": "Empty state needs an accessible name.",
+      "status": "sent",
+      "createdAt": "2026-11-18T16:12:00.000Z"
+    },
+    {
+      "id": "msg_flagged",
+      "channelId": "chan_social",
+      "authorId": "user_threadly_002",
+      "body": "This message was flagged by the channel rules.",
+      "status": "flagged",
+      "createdAt": "2026-11-18T19:02:00.000Z"
+    },
+    {
+      "id": "msg_deleted",
+      "channelId": "chan_incidents",
+      "authorId": "user_threadly_001",
+      "body": "",
+      "status": "deleted",
+      "createdAt": "2026-11-17T02:14:00.000Z"
+    }
+  ]
+}

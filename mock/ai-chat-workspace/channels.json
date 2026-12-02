@@ -1,0 +1,39 @@
+{
+  "channels": [
+    {
+      "id": "chan_launch",
+      "name": "launch",
+      "visibility": "public",
+      "memberCount": 18,
+      "status": "active"
+    },
+    {
+      "id": "chan_design",
+      "name": "design",
+      "visibility": "public",
+      "memberCount": 9,
+      "status": "active"
+    },
+    {
+      "id": "chan_incidents",
+      "name": "incidents",
+      "visibility": "private",
+      "memberCount": 6,
+      "status": "active"
+    },
+    {
+      "id": "chan_social",
+      "name": "random",
+      "visibility": "public",
+      "memberCount": 22,
+      "status": "muted"
+    },
+    {
+      "id": "chan_old",
+      "name": "offsite-2025",
+      "visibility": "private",
+      "memberCount": 0,
+      "status": "archived"
+    }
+  ]
+}

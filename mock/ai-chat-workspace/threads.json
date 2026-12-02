@@ -1,0 +1,32 @@
+{
+  "threads": [
+    {
+      "id": "thr_ship",
+      "channelId": "chan_launch",
+      "rootMessageId": "msg_launch_1",
+      "replyCount": 6,
+      "status": "open"
+    },
+    {
+      "id": "thr_badge",
+      "channelId": "chan_launch",
+      "rootMessageId": "msg_launch_2",
+      "replyCount": 2,
+      "status": "open"
+    },
+    {
+      "id": "thr_a11y",
+      "channelId": "chan_design",
+      "rootMessageId": "msg_design_1",
+      "replyCount": 3,
+      "status": "resolved"
+    },
+    {
+      "id": "thr_old",
+      "channelId": "chan_old",
+      "rootMessageId": null,
+      "replyCount": 0,
+      "status": "archived"
+    }
+  ]
+}

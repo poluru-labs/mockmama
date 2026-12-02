@@ -15,6 +15,10 @@
       "entity": "app"
     },
     {
+      "path": "channels.json",
+      "entity": "channels"
+    },
+    {
       "path": "chat-completions.json",
       "entity": "chat completions"
     },
@@ -27,6 +31,10 @@
       "entity": "dashboard overview"
     },
     {
+      "path": "messages.json",
+      "entity": "messages"
+    },
+    {
       "path": "navigation.json",
       "entity": "navigation"
     },
@@ -37,6 +45,10 @@
     {
       "path": "settings.json",
       "entity": "settings"
+    },
+    {
+      "path": "threads.json",
+      "entity": "threads"
     },
     {
       "path": "users.json",
