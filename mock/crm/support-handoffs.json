@@ -1,0 +1,12 @@
+{
+  "handoffs": [
+    {
+      "id": "handoff_ord_delay",
+      "ticketId": "tkt_48102",
+      "externalOrderId": "ord-10041",
+      "channel": "ai-customer-support-console",
+      "status": "linked",
+      "updatedAt": "2026-03-19T10:00:00.000Z"
+    }
+  ]
+}
