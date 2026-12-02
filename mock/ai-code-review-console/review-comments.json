@@ -1,0 +1,36 @@
+{
+  "comments": [
+    {
+      "id": "cmt_1842_1",
+      "pullRequestId": "pr_1842",
+      "authorId": "user_diffwise_001",
+      "status": "open",
+      "body": "Please announce the empty state to screen readers.",
+      "createdAt": "2026-11-18T16:04:00.000Z"
+    },
+    {
+      "id": "cmt_1855_1",
+      "pullRequestId": "pr_1855",
+      "authorId": "user_diffwise_001",
+      "status": "open",
+      "body": "Remove the raw payload before this can merge.",
+      "createdAt": "2026-11-18T13:42:00.000Z"
+    },
+    {
+      "id": "cmt_1848_1",
+      "pullRequestId": "pr_1848",
+      "authorId": "user_diffwise_002",
+      "status": "resolved",
+      "body": "Added the retry failure test.",
+      "createdAt": "2026-11-17T11:05:00.000Z"
+    },
+    {
+      "id": "cmt_1860_1",
+      "pullRequestId": "pr_1860",
+      "authorId": "user_diffwise_002",
+      "status": "outdated",
+      "body": "This guide is archived. Closing the rewrite.",
+      "createdAt": "2026-11-10T17:40:00.000Z"
+    }
+  ]
+}

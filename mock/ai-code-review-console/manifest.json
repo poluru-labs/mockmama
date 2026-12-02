@@ -27,12 +27,24 @@
       "entity": "dashboard overview"
     },
     {
+      "path": "findings.json",
+      "entity": "findings"
+    },
+    {
       "path": "navigation.json",
       "entity": "navigation"
     },
     {
       "path": "notifications.json",
       "entity": "notifications"
+    },
+    {
+      "path": "pull-requests.json",
+      "entity": "pull requests"
+    },
+    {
+      "path": "review-comments.json",
+      "entity": "review comments"
     },
     {
       "path": "settings.json",

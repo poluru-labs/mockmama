@@ -1,0 +1,44 @@
+{
+  "findings": [
+    {
+      "id": "find_a11y_1842",
+      "pullRequestId": "pr_1842",
+      "policyId": "pol_a11y",
+      "severity": "medium",
+      "status": "open",
+      "title": "Empty state is not announced",
+      "file": "src/palette/EmptyState.tsx",
+      "line": 42
+    },
+    {
+      "id": "find_secret_1855",
+      "pullRequestId": "pr_1855",
+      "policyId": "pol_secrets",
+      "severity": "high",
+      "status": "open",
+      "title": "Possible token in debug log",
+      "file": "src/payments/debug.ts",
+      "line": 18
+    },
+    {
+      "id": "find_test_1848",
+      "pullRequestId": "pr_1848",
+      "policyId": "pol_tests",
+      "severity": "low",
+      "status": "resolved",
+      "title": "Retry path lacked a failure test",
+      "file": "src/webhooks/retry.spec.ts",
+      "line": 9
+    },
+    {
+      "id": "find_size_1851",
+      "pullRequestId": "pr_1851",
+      "policyId": "pol_size",
+      "severity": "low",
+      "status": "waived",
+      "title": "Draft patch is still under the size cap",
+      "file": "src/cache/trips.ts",
+      "line": 1
+    }
+  ]
+}

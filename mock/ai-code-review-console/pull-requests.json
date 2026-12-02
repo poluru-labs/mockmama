@@ -1,0 +1,64 @@
+{
+  "pullRequests": [
+    {
+      "id": "pr_1842",
+      "repoId": "repo_storefront",
+      "number": 1842,
+      "title": "Fix keyboard order in the command palette",
+      "authorId": "user_diffwise_002",
+      "status": "open",
+      "risk": "medium",
+      "additions": 86,
+      "deletions": 21,
+      "updatedAt": "2026-11-18T16:00:00.000Z"
+    },
+    {
+      "id": "pr_1848",
+      "repoId": "repo_billing",
+      "number": 1848,
+      "title": "Retry failed invoice webhooks",
+      "authorId": "user_diffwise_001",
+      "status": "merged",
+      "risk": "low",
+      "additions": 40,
+      "deletions": 6,
+      "updatedAt": "2026-11-17T11:20:00.000Z"
+    },
+    {
+      "id": "pr_1851",
+      "repoId": "repo_mobile",
+      "number": 1851,
+      "title": "Draft offline cache for the trip list",
+      "authorId": "user_diffwise_002",
+      "status": "draft",
+      "risk": "low",
+      "additions": 12,
+      "deletions": 0,
+      "updatedAt": "2026-11-18T09:15:00.000Z"
+    },
+    {
+      "id": "pr_1855",
+      "repoId": "repo_billing",
+      "number": 1855,
+      "title": "Log payment debug payloads",
+      "authorId": "user_diffwise_002",
+      "status": "changes_requested",
+      "risk": "high",
+      "additions": 64,
+      "deletions": 3,
+      "updatedAt": "2026-11-18T13:40:00.000Z"
+    },
+    {
+      "id": "pr_1860",
+      "repoId": "repo_docs",
+      "number": 1860,
+      "title": "Rewrite the archived migration guide",
+      "authorId": "user_diffwise_001",
+      "status": "closed",
+      "risk": "low",
+      "additions": 8,
+      "deletions": 120,
+      "updatedAt": "2026-11-10T18:00:00.000Z"
+    }
+  ]
+}
