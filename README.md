@@ -64,6 +64,8 @@ Everything lives under `mock/`. This catalog lists domain packs, AI workspace pa
 | [`mock/enterprise-billing-dashboard/`](mock/enterprise-billing-dashboard/) | Invoices, subscriptions, payments, collections |
 | [`mock/enterprise-banking-operations/`](mock/enterprise-banking-operations/) | Clearing, payments, screening, liquidity |
 | [`mock/enterprise-claims-copilot/`](mock/enterprise-claims-copilot/) | Performance copilot (scorecards, alerts) plus hospitality ops vista |
+| [`mock/platform/`](mock/platform/) | Shared demo tenancy: feature flags, usage quotas, integration health |
+| [`mock/cross-links.json`](mock/cross-links.json) | Resolved edges between datasets (orders, tickets, courses, receipts) |
 | [`mock/enterprise-clinic-admin/`](mock/enterprise-clinic-admin/) | Appointments, providers, visits, orders |
 | [`mock/enterprise-compliance-dashboard/`](mock/enterprise-compliance-dashboard/) | Policies, controls, evidence, readiness |
 | [`mock/enterprise-construction-dashboard/`](mock/enterprise-construction-dashboard/) | Sites, RFIs, spend, schedules |
@@ -134,6 +136,8 @@ npm run api:dev       # http://localhost:3000
 
 ```http
 GET  /api/v1                                              # all datasets
+GET  /api/v1/cross-links                                  # dataset graph edges
+GET  /api/v1/{dataset}/{resource}?limit=50&offset=0       # optional pagination
 GET  /api/v1/ai-course-creator                            # resources in dataset
 GET  /api/v1/ai-course-creator/activity                   # collection or document
 GET  /api/v1/ai-course-creator/activity/act_001         # single record
