@@ -31,6 +31,14 @@
       "entity": "dashboard overview"
     },
     {
+      "path": "memberships.json",
+      "entity": "memberships"
+    },
+    {
+      "path": "mentions.json",
+      "entity": "mentions"
+    },
+    {
       "path": "messages.json",
       "entity": "messages"
     },
@@ -41,6 +49,10 @@
     {
       "path": "notifications.json",
       "entity": "notifications"
+    },
+    {
+      "path": "reactions.json",
+      "entity": "reactions"
     },
     {
       "path": "settings.json",

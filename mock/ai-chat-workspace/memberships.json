@@ -1,0 +1,32 @@
+{
+  "memberships": [
+    {
+      "id": "mem_noah_launch",
+      "channelId": "chan_launch",
+      "userId": "user_threadly_001",
+      "role": "owner",
+      "status": "active"
+    },
+    {
+      "id": "mem_leah_launch",
+      "channelId": "chan_launch",
+      "userId": "user_threadly_002",
+      "role": "member",
+      "status": "active"
+    },
+    {
+      "id": "mem_leah_inc",
+      "channelId": "chan_incidents",
+      "userId": "user_threadly_002",
+      "role": "guest",
+      "status": "pending"
+    },
+    {
+      "id": "mem_noah_old",
+      "channelId": "chan_old",
+      "userId": "user_threadly_001",
+      "role": "owner",
+      "status": "left"
+    }
+  ]
+}
