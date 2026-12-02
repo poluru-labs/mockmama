@@ -1,0 +1,31 @@
+{
+  "quotas": [
+    {
+      "id": "quota_api_reads",
+      "workspaceId": "ws_platform_001",
+      "metric": "api.read",
+      "limit": 500000,
+      "used": 12840,
+      "period": "2026-03",
+      "status": "ok"
+    },
+    {
+      "id": "quota_ai_tokens",
+      "workspaceId": "ws_platform_001",
+      "metric": "ai.tokens",
+      "limit": 2000000,
+      "used": 412800,
+      "period": "2026-03",
+      "status": "ok"
+    },
+    {
+      "id": "quota_storage_mb",
+      "workspaceId": "ws_platform_001",
+      "metric": "storage.mb",
+      "limit": 5120,
+      "used": 4890,
+      "period": "2026-03",
+      "status": "warning"
+    }
+  ]
+}

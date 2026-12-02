@@ -1,0 +1,25 @@
+{
+  "flags": [
+    {
+      "id": "flag_api_pagination",
+      "key": "api.pagination",
+      "enabled": true,
+      "rolloutPct": 100,
+      "description": "Paginated collection responses on mock API"
+    },
+    {
+      "id": "flag_ai_batch_edit",
+      "key": "ai.photo.batch_v2",
+      "enabled": true,
+      "rolloutPct": 35,
+      "description": "Photo studio batch retouch pipeline"
+    },
+    {
+      "id": "flag_eval_autopromote",
+      "key": "ai.eval.auto_promote",
+      "enabled": false,
+      "rolloutPct": 0,
+      "description": "Automatic model promotion after eval gate"
+    }
+  ]
+}
