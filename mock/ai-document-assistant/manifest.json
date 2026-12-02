@@ -23,8 +23,16 @@
       "entity": "chat sessions"
     },
     {
+      "path": "clauses.json",
+      "entity": "clauses"
+    },
+    {
       "path": "comments.json",
       "entity": "comments"
+    },
+    {
+      "path": "comparisons.json",
+      "entity": "comparisons"
     },
     {
       "path": "dashboard-overview.json",
@@ -45,6 +53,10 @@
     {
       "path": "settings.json",
       "entity": "settings"
+    },
+    {
+      "path": "templates.json",
+      "entity": "templates"
     },
     {
       "path": "users.json",

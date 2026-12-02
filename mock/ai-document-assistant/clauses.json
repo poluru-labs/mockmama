@@ -1,0 +1,32 @@
+{
+  "clauses": [
+    {
+      "id": "cls_liability",
+      "templateId": "tpl_msa",
+      "title": "Limitation of liability",
+      "status": "approved",
+      "risk": "high"
+    },
+    {
+      "id": "cls_term",
+      "templateId": "tpl_nda",
+      "title": "Term",
+      "status": "approved",
+      "risk": "low"
+    },
+    {
+      "id": "cls_sub",
+      "templateId": "tpl_dpa",
+      "title": "Subprocessors",
+      "status": "draft",
+      "risk": "medium"
+    },
+    {
+      "id": "cls_old_pay",
+      "templateId": "tpl_order",
+      "title": "Payment schedule 2025",
+      "status": "retired",
+      "risk": "low"
+    }
+  ]
+}

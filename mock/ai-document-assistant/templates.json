@@ -1,0 +1,28 @@
+{
+  "templates": [
+    {
+      "id": "tpl_msa",
+      "name": "Master services agreement",
+      "status": "published",
+      "clauseCount": 18
+    },
+    {
+      "id": "tpl_dpa",
+      "name": "Data processing addendum",
+      "status": "published",
+      "clauseCount": 11
+    },
+    {
+      "id": "tpl_nda",
+      "name": "Mutual NDA",
+      "status": "published",
+      "clauseCount": 7
+    },
+    {
+      "id": "tpl_order",
+      "name": "Order form",
+      "status": "retired",
+      "clauseCount": 5
+    }
+  ]
+}

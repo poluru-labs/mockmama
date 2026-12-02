@@ -1,0 +1,36 @@
+{
+  "comparisons": [
+    {
+      "id": "cmp_vendor",
+      "documentId": "doc_vendor_saas",
+      "fromVersionId": "ver_vendor_2",
+      "toVersionId": "ver_vendor_3",
+      "status": "ready",
+      "materialChanges": 1
+    },
+    {
+      "id": "cmp_dpa",
+      "documentId": "doc_dpa",
+      "fromVersionId": null,
+      "toVersionId": "ver_dpa_1",
+      "status": "waiting_baseline",
+      "materialChanges": 0
+    },
+    {
+      "id": "cmp_nda",
+      "documentId": "doc_nda",
+      "fromVersionId": "ver_nda_1",
+      "toVersionId": "ver_nda_1",
+      "status": "no_changes",
+      "materialChanges": 0
+    },
+    {
+      "id": "cmp_old",
+      "documentId": "doc_old_order",
+      "fromVersionId": null,
+      "toVersionId": null,
+      "status": "cancelled",
+      "materialChanges": 0
+    }
+  ]
+}
