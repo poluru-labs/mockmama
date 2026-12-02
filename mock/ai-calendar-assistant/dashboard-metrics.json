@@ -1,0 +1,29 @@
+{
+  "metrics": [
+    {
+      "label": "Focus hours kept",
+      "value": "22",
+      "hint": "This week"
+    },
+    {
+      "label": "Open conflicts",
+      "value": "1",
+      "hint": "Needs a move"
+    },
+    {
+      "label": "Holds expiring",
+      "value": "2",
+      "hint": "Next 48 hours"
+    },
+    {
+      "label": "Scheduling links",
+      "value": "3",
+      "hint": "Active or paused"
+    },
+    {
+      "label": "Fixtures",
+      "value": "1.1",
+      "hint": "Dataset"
+    }
+  ]
+}
