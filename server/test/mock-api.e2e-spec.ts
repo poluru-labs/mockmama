@@ -61,6 +61,37 @@ describe("Mock API (e2e)", () => {
       });
   });
 
+  it("GET collection supports limit and offset", () => {
+    return request(app.getHttpServer())
+      .get("/api/v1/ai-course-creator/activity?limit=2&offset=0")
+      .expect(200)
+      .expect(({ body }) => {
+        expect(body.data.length).toBe(2);
+        expect(body.meta.limit).toBe(2);
+        expect(body.meta.hasMore).toBe(true);
+      });
+  });
+
+  it("GET returns 304 when If-None-Match matches ETag", async () => {
+    const first = await request(app.getHttpServer()).get("/api/v1/ai-course-creator/activity/act_001");
+    const etag = first.headers.etag;
+    expect(etag).toBeTruthy();
+    await request(app.getHttpServer())
+      .get("/api/v1/ai-course-creator/activity/act_001")
+      .set("If-None-Match", etag)
+      .expect(304);
+  });
+
+  it("GET /api/v1/cross-links", () => {
+    return request(app.getHttpServer())
+      .get("/api/v1/cross-links")
+      .expect(200)
+      .expect(({ body }) => {
+        expect(body.meta.resource).toBe("cross-links");
+        expect(body.data.length).toBeGreaterThan(0);
+      });
+  });
+
   it("POST then DELETE item (in-memory)", async () => {
     const created = await request(app.getHttpServer())
       .post("/api/v1/ai-course-creator/activity")

@@ -20,6 +20,10 @@ Default URL: `http://localhost:3000`
 - **Resource** = JSON basename without `.json` (e.g. `activity` → `activity.json`).
 - Responses wrap payloads in `{ data, meta }` for lists and items.
 
+Collection `GET` accepts optional `limit` and `offset` query params. Responses include a weak `ETag`; send `If-None-Match` for `304` when unchanged.
+
+`GET /api/v1/cross-links` returns the root [`mock/cross-links.json`](../mock/cross-links.json) graph.
+
 See [CONTRIBUTING.md](../CONTRIBUTING.md) for the full method table and contribution rules.
 
 ## Project layout
