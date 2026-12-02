@@ -1,0 +1,32 @@
+{
+  "citations": [
+    {
+      "id": "cite_course",
+      "articleId": "art_onboarding_path",
+      "sourceId": "src_course_page",
+      "locator": "course-001",
+      "status": "verified"
+    },
+    {
+      "id": "cite_figma",
+      "articleId": "art_palette_a11y",
+      "sourceId": "src_figma_notes",
+      "locator": "frame 12",
+      "status": "stale"
+    },
+    {
+      "id": "cite_ticket",
+      "articleId": "art_refund_macro",
+      "sourceId": "src_ticket_export",
+      "locator": "thread 441",
+      "status": "verified"
+    },
+    {
+      "id": "cite_missing",
+      "articleId": "art_old_launch",
+      "sourceId": "src_missing",
+      "locator": null,
+      "status": "broken"
+    }
+  ]
+}

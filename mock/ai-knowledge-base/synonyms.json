@@ -1,0 +1,39 @@
+{
+  "synonyms": [
+    {
+      "id": "syn_course",
+      "term": "data literacy",
+      "aliases": [
+        "analytics 101",
+        "course-001"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "syn_palette",
+      "term": "command palette",
+      "aliases": [
+        "cmd-k",
+        "quick open"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "syn_refund",
+      "term": "refund",
+      "aliases": [
+        "credit",
+        "reversal"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "syn_old",
+      "term": "launch FAQ",
+      "aliases": [
+        "2024 faq"
+      ],
+      "status": "retired"
+    }
+  ]
+}

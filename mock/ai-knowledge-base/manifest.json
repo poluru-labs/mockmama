@@ -27,6 +27,10 @@
       "entity": "chat sessions"
     },
     {
+      "path": "citations.json",
+      "entity": "citations"
+    },
+    {
       "path": "collections.json",
       "entity": "collections"
     },
@@ -51,6 +55,10 @@
       "entity": "notifications"
     },
     {
+      "path": "publish-jobs.json",
+      "entity": "publish jobs"
+    },
+    {
       "path": "settings.json",
       "entity": "settings"
     },
@@ -61,6 +69,10 @@
     {
       "path": "spaces.json",
       "entity": "spaces"
+    },
+    {
+      "path": "synonyms.json",
+      "entity": "synonyms"
     },
     {
       "path": "users.json",

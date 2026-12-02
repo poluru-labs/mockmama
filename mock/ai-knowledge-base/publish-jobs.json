@@ -1,0 +1,28 @@
+{
+  "jobs": [
+    {
+      "id": "job_onboarding",
+      "articleId": "art_onboarding_path",
+      "status": "published",
+      "scheduledFor": "2026-11-18T11:00:00.000Z"
+    },
+    {
+      "id": "job_palette",
+      "articleId": "art_palette_a11y",
+      "status": "pending_review",
+      "scheduledFor": "2026-11-20T15:00:00.000Z"
+    },
+    {
+      "id": "job_refund",
+      "articleId": "art_refund_macro",
+      "status": "blocked",
+      "scheduledFor": null
+    },
+    {
+      "id": "job_archive",
+      "articleId": "art_old_launch",
+      "status": "cancelled",
+      "scheduledFor": "2026-01-04T12:00:00.000Z"
+    }
+  ]
+}
