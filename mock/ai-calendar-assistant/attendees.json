@@ -1,0 +1,32 @@
+{
+  "attendees": [
+    {
+      "id": "att_elena_q2",
+      "eventId": "evt_q2_roadmap",
+      "name": "Elena Vasquez",
+      "email": "elena.vasquez@slotline.example.com",
+      "response": "accepted"
+    },
+    {
+      "id": "att_chris_q2",
+      "eventId": "evt_q2_roadmap",
+      "name": "Chris Adeyemi",
+      "email": "chris.adeyemi@slotline.example.com",
+      "response": "tentative"
+    },
+    {
+      "id": "att_guest",
+      "eventId": "evt_design_crit",
+      "name": "Guest Reviewer",
+      "email": "guest.reviewer@example.com",
+      "response": "needs_action"
+    },
+    {
+      "id": "att_demo",
+      "eventId": "evt_cancelled",
+      "name": "Vendor Contact",
+      "email": "vendor.contact@example.com",
+      "response": "declined"
+    }
+  ]
+}

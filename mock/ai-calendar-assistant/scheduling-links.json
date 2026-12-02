@@ -1,0 +1,32 @@
+{
+  "links": [
+    {
+      "id": "link_elena_30",
+      "ownerId": "user_slotline_001",
+      "durationMinutes": 30,
+      "status": "active",
+      "url": "https://slotline.example.com/elena/30"
+    },
+    {
+      "id": "link_chris_15",
+      "ownerId": "user_slotline_002",
+      "durationMinutes": 15,
+      "status": "active",
+      "url": "https://slotline.example.com/chris/15"
+    },
+    {
+      "id": "link_team_45",
+      "ownerId": "user_slotline_001",
+      "durationMinutes": 45,
+      "status": "paused",
+      "url": "https://slotline.example.com/reviews/45"
+    },
+    {
+      "id": "link_old",
+      "ownerId": "user_slotline_002",
+      "durationMinutes": 60,
+      "status": "expired",
+      "url": "https://slotline.example.com/archive/60"
+    }
+  ]
+}

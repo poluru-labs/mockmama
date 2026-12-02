@@ -15,6 +15,10 @@
       "entity": "app"
     },
     {
+      "path": "attendees.json",
+      "entity": "attendees"
+    },
+    {
       "path": "calendars.json",
       "entity": "calendars"
     },
@@ -55,8 +59,16 @@
       "entity": "notifications"
     },
     {
+      "path": "preferences.json",
+      "entity": "preferences"
+    },
+    {
       "path": "reminders.json",
       "entity": "reminders"
+    },
+    {
+      "path": "scheduling-links.json",
+      "entity": "scheduling links"
     },
     {
       "path": "settings.json",

@@ -1,0 +1,32 @@
+{
+  "preferences": [
+    {
+      "id": "pref_elena",
+      "userId": "user_slotline_001",
+      "minNoticeHours": 4,
+      "bufferMinutes": 10,
+      "status": "active"
+    },
+    {
+      "id": "pref_chris",
+      "userId": "user_slotline_002",
+      "minNoticeHours": 12,
+      "bufferMinutes": 15,
+      "status": "active"
+    },
+    {
+      "id": "pref_team",
+      "userId": "user_slotline_001",
+      "minNoticeHours": 24,
+      "bufferMinutes": 0,
+      "status": "draft"
+    },
+    {
+      "id": "pref_old",
+      "userId": "user_slotline_002",
+      "minNoticeHours": 0,
+      "bufferMinutes": 0,
+      "status": "disabled"
+    }
+  ]
+}
