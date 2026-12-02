@@ -28,17 +28,22 @@ Everything lives under `mock/`. This catalog lists domain packs, AI workspace pa
 | [`mock/logistics/`](mock/logistics/) | Warehouses, shipments, carriers, tracking, inventory, fulfillment |
 | [`mock/library/`](mock/library/) | Books, members, loans, holds, branches, programs, digital items |
 | [`mock/learning/`](mock/learning/) | Courses, lessons, enrollments, quizzes, paths, cohorts, certificates |
+| [`mock/ai-calendar-assistant/`](mock/ai-calendar-assistant/) | Calendars, focus blocks, conflicts, holds, scheduling links |
+| [`mock/ai-chat-workspace/`](mock/ai-chat-workspace/) | Channels, threads, mentions, reactions, moderation |
+| [`mock/ai-code-review-console/`](mock/ai-code-review-console/) | Pull requests, findings, policies, suggestions, review queue |
 | [`mock/ai-contract-review-workspace/`](mock/ai-contract-review-workspace/) | Contract review agents, risks, playbook versions, SLAs, webhooks, redlines, queue (manifest 1.2.0) |
 | [`mock/ai-course-creator/`](mock/ai-course-creator/) | Course design agents, cohorts, certificates, LMS exports, publish schedule, rubrics, queue |
 | [`mock/ai-customer-support-console/`](mock/ai-customer-support-console/) | Tickets, KB gaps, saved replies, agent performance, customer timelines, incidents |
 | [`mock/ai-data-analysis-workbench/`](mock/ai-data-analysis-workbench/) | Datasets, lineage, query favorites, warehouse costs, notebooks, alert subscriptions |
 | [`mock/ai-dataset-labeling-platform/`](mock/ai-dataset-labeling-platform/) | Projects, import jobs, inter-rater reports, certifications, consensus, QA exports |
+| [`mock/ai-document-assistant/`](mock/ai-document-assistant/) | Documents, versions, clauses, signatures, exports |
 | [`mock/ai-email-assistant/`](mock/ai-email-assistant/) | Inbox, shared mailboxes, send audit, spam reports, templates, scheduling |
 | [`mock/ai-evaluation-dashboard/`](mock/ai-evaluation-dashboard/) | Eval suites, benchmark trends, budgets, dataset snapshots, postmortems, promotion gates |
 | [`mock/ai-image-generation-gallery/`](mock/ai-image-generation-gallery/) | Image generations, presets, collections, approvals, seed sweeps |
 | [`mock/ai-interior-design-studio/`](mock/ai-interior-design-studio/) | Design projects, briefs, moodboards, layouts, shopping lists |
 | [`mock/ai-interview-coach/`](mock/ai-interview-coach/) | Practice sessions, drills, STAR feedback, recordings, coaching queue |
 | [`mock/ai-invoice-processing/`](mock/ai-invoice-processing/) | Invoice extraction, validation, vendors, exceptions, payment batches |
+| [`mock/ai-knowledge-base/`](mock/ai-knowledge-base/) | Spaces, articles, sources, gaps, citations |
 | [`mock/ai-language-tutor/`](mock/ai-language-tutor/) | Lessons, dialogues, vocabulary, pronunciation, review schedule |
 | [`mock/ai-meal-planner/`](mock/ai-meal-planner/) | Weekly menus, macros, grocery lists, pantry, preferences |
 | [`mock/ai-meeting-notes/`](mock/ai-meeting-notes/) | Meetings, live summaries, decisions, action items, calendar sync |
@@ -191,17 +196,22 @@ Demo passwords in auth and ecommerce users are `demo123` (customers) and `admin1
 - **Logistics** — warehouses, carriers, shipments, packages, tracking events, pick tasks, inventory, and exceptions.
 - **Library** — catalog, copies, members, loans, holds, fines, branch programs, and digital lending.
 - **Learning** — courses, lessons, students, enrollments, quizzes, assignments, paths, cohorts, and badges.
+- **AI calendar assistant** — calendars, focus time, conflicts, holds, and scheduling links.
+- **AI chat workspace** — channels, threads, mentions, reactions, and moderation.
+- **AI code review** — pull requests, findings, policies, suggestions, and the review queue.
 - **AI contract review** — contracts, clauses, agents, rubrics, obligations, playbook diffs, redlines, queue, and MSA alerts.
 - **AI course creator** — courses, outcomes, modules, syllabi, lessons, assessments, rubrics, source materials, and review queue.
 - **AI customer support** — tickets, customers, KB articles, macros, sentiment coaching, SLA, escalations, incidents, and inbox views.
 - **AI data analysis** — datasets, schema catalogs, queries, chart recommendations, insights, notebooks, runs, quality alerts, and exports.
 - **AI dataset labeling** — projects, guidelines, items, annotations, AI suggestions, consensus, QA, waves, and export manifests.
+- **AI document assistant** — versions, comments, clauses, signatures, and exports.
 - **AI email assistant** — threads, inbox triage, tone drafts, summaries, templates, follow-ups, quarantine, and scheduled sends.
 - **AI evaluation** — golden sets, eval runs, regression alerts, scorecards, raters, promotion gates, and scheduled jobs.
 - **AI image gallery** — generations, style presets, collections, approvals, and seed sweeps.
 - **AI interior design** — client projects, briefs, moodboards, layouts, and shopping lists.
 - **AI interview coach** — behavioral and technical drills, STAR feedback, and session recaps.
 - **AI invoice processing** — OCR extraction, vendor match, validation, and AP routing.
+- **AI knowledge base** — spaces, articles, sources, gaps, and citations.
 - **AI language tutor** — CEFR lessons, dialogues, corrections, and spaced review.
 - **AI meal planner** — macro plans, weekly menus, grocery lists, and leftovers.
 - **AI meeting notes** — transcripts, decisions, action items, and calendar sync.

@@ -69,6 +69,62 @@
         "resource": "bills",
         "recordId": "bill-002"
       }
+    },
+    {
+      "id": "lnk_review_task",
+      "label": "Review suggestion linked to a task",
+      "from": {
+        "dataset": "ai-code-review-console",
+        "resource": "suggestions",
+        "recordId": "sug_homepage_wireframe"
+      },
+      "to": {
+        "dataset": "tasks",
+        "resource": "tasks",
+        "recordId": "task-002"
+      }
+    },
+    {
+      "id": "lnk_article_course",
+      "label": "Knowledge article points at a course",
+      "from": {
+        "dataset": "ai-knowledge-base",
+        "resource": "articles",
+        "recordId": "art_onboarding_path"
+      },
+      "to": {
+        "dataset": "learning",
+        "resource": "courses",
+        "recordId": "course-001"
+      }
+    },
+    {
+      "id": "lnk_calendar_meeting",
+      "label": "Calendar event linked to meeting notes",
+      "from": {
+        "dataset": "ai-calendar-assistant",
+        "resource": "events",
+        "recordId": "evt_q2_roadmap"
+      },
+      "to": {
+        "dataset": "ai-meeting-notes",
+        "resource": "meetings",
+        "recordId": "mtg_q2_roadmap"
+      }
+    },
+    {
+      "id": "lnk_document_contract",
+      "label": "Document draft linked to a contract",
+      "from": {
+        "dataset": "ai-document-assistant",
+        "resource": "documents",
+        "recordId": "doc_vendor_saas"
+      },
+      "to": {
+        "dataset": "ai-contract-review-workspace",
+        "resource": "contracts",
+        "recordId": "ctr_vendor_saas_2026_014"
+      }
     }
   ]
 }
