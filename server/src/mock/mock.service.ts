@@ -4,6 +4,8 @@ import {
   Injectable,
   NotFoundException,
 } from "@nestjs/common";
+import * as fs from "node:fs";
+import * as path from "node:path";
 import { AppConfigService } from "../config/app-config.service";
 import { ApiItemResponse, ApiListResponse } from "../common/types/api-response";
 import { findCollectionKey } from "./utils/collection.util";
@@ -17,12 +19,26 @@ export class MockService {
     private readonly config: AppConfigService,
   ) {}
 
+  getRootLinks(): ApiListResponse<unknown> {
+    const filePath = path.join(this.config.mockRoot, "cross-links.json");
+    const doc = JSON.parse(fs.readFileSync(filePath, "utf8")) as { links: unknown[] };
+    return {
+      data: doc.links,
+      meta: { dataset: "_root", resource: "cross-links", total: doc.links.length, collectionKey: "links" },
+    };
+  }
+
   listResources(dataset: string): { data: string[]; meta: { dataset: string; total: number } } {
     const data = listResources(this.config.mockRoot, dataset);
     return { data, meta: { dataset, total: data.length } };
   }
 
-  getDataset(dataset: string, resource: string, id?: string): ApiListResponse<unknown> | ApiItemResponse<unknown> {
+  getDataset(
+    dataset: string,
+    resource: string,
+    id?: string,
+    page?: { limit: number; offset: number },
+  ): ApiListResponse<unknown> | ApiItemResponse<unknown> {
     const doc = this.store.readFull(dataset, resource);
     const collectionKey = findCollectionKey(doc);
 
@@ -43,9 +59,25 @@ export class MockService {
 
     if (collectionKey) {
       const { items } = this.store.readCollection(dataset, resource);
+      const total = items.length;
+      if (page) {
+        const slice = items.slice(page.offset, page.offset + page.limit);
+        return {
+          data: slice,
+          meta: {
+            dataset,
+            resource,
+            total,
+            collectionKey,
+            limit: page.limit,
+            offset: page.offset,
+            hasMore: page.offset + page.limit < total,
+          },
+        };
+      }
       return {
         data: items,
-        meta: { dataset, resource, total: items.length, collectionKey },
+        meta: { dataset, resource, total, collectionKey },
       };
     }
 

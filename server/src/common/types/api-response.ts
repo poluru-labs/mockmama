@@ -3,6 +3,9 @@ export type ApiListMeta = {
   resource: string;
   total: number;
   collectionKey?: string;
+  limit?: number;
+  offset?: number;
+  hasMore?: boolean;
 };
 
 export type ApiListResponse<T> = {
