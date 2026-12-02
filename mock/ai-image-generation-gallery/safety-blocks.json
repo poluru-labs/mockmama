@@ -1,0 +1,10 @@
+{
+  "blocks": [
+    {
+      "id": "blk_trademark",
+      "generationId": "gen_4821",
+      "reason": "logo_detected",
+      "severity": "medium"
+    }
+  ]
+}

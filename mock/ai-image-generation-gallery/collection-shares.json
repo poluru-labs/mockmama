@@ -1,0 +1,9 @@
+{
+  "shares": [
+    {
+      "id": "share_brand_kit",
+      "collectionId": "col_coastal_q2",
+      "permission": "comment"
+    }
+  ]
+}

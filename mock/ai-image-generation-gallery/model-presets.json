@@ -1,0 +1,10 @@
+{
+  "presets": [
+    {
+      "id": "preset_photoreal",
+      "model": "gpt-image-1",
+      "style": "photoreal",
+      "steps": 28
+    }
+  ]
+}
