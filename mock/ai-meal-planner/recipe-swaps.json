@@ -1,0 +1,10 @@
+{
+  "swaps": [
+    {
+      "id": "swap_tofu",
+      "fromMealId": "meal_lunch_tue",
+      "toMealId": "meal_lunch_tofu",
+      "reason": "vegetarian"
+    }
+  ]
+}

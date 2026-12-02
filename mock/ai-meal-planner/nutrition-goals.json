@@ -1,0 +1,10 @@
+{
+  "goals": [
+    {
+      "id": "goal_cut",
+      "targetCalories": 2100,
+      "proteinG": 140,
+      "status": "active"
+    }
+  ]
+}

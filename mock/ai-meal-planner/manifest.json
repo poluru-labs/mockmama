@@ -1,78 +1,94 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Fixture JSON for AI Meal Planner.",
   "files": [
     {
-      "path": "app.json",
-      "entity": "application metadata"
-    },
-    {
-      "path": "workspace.json",
-      "entity": "workspace / tenant"
+      "path": "activity.json",
+      "entity": "activity"
     },
     {
       "path": "agents.json",
-      "entity": "AiAgent[]"
+      "entity": "agents"
+    },
+    {
+      "path": "app.json",
+      "entity": "app"
+    },
+    {
+      "path": "chat-completions.json",
+      "entity": "chat completions"
+    },
+    {
+      "path": "chat-sessions.json",
+      "entity": "chat sessions"
     },
     {
       "path": "dashboard-metrics.json",
       "entity": "dashboard metrics"
     },
     {
-      "path": "preferences.json",
-      "entity": "diet profiles"
+      "path": "dashboard-overview.json",
+      "entity": "dashboard overview"
     },
     {
-      "path": "macro-plans.json",
-      "entity": "macro splits"
-    },
-    {
-      "path": "weekly-menus.json",
-      "entity": "week grids"
+      "path": "delivery-windows.json",
+      "entity": "delivery windows"
     },
     {
       "path": "grocery-lists.json",
-      "entity": "aisle lists"
+      "entity": "grocery lists"
     },
     {
       "path": "leftovers.json",
-      "entity": "remix suggestions"
+      "entity": "leftovers"
     },
     {
-      "path": "chat-sessions.json",
-      "entity": "ChatSession samples"
-    },
-    {
-      "path": "chat-completions.json",
-      "entity": "mock completions by category"
-    },
-    {
-      "path": "pantry-snapshot.json",
-      "entity": "pantry inventory"
-    },
-    {
-      "path": "users.json",
-      "entity": "team users"
+      "path": "macro-plans.json",
+      "entity": "macro plans"
     },
     {
       "path": "navigation.json",
-      "entity": "primary nav"
-    },
-    {
-      "path": "settings.json",
-      "entity": "workspace settings"
-    },
-    {
-      "path": "dashboard-overview.json",
-      "entity": "dashboard summary"
-    },
-    {
-      "path": "activity.json",
-      "entity": "audit activity"
+      "entity": "navigation"
     },
     {
       "path": "notifications.json",
-      "entity": "in-app notifications"
+      "entity": "notifications"
+    },
+    {
+      "path": "nutrition-goals.json",
+      "entity": "nutrition goals"
+    },
+    {
+      "path": "pantry-snapshot.json",
+      "entity": "pantry snapshot"
+    },
+    {
+      "path": "preferences.json",
+      "entity": "preferences"
+    },
+    {
+      "path": "recipe-swaps.json",
+      "entity": "recipe swaps"
+    },
+    {
+      "path": "settings.json",
+      "entity": "settings"
+    },
+    {
+      "path": "users.json",
+      "entity": "users"
+    },
+    {
+      "path": "waste-tracker.json",
+      "entity": "waste tracker"
+    },
+    {
+      "path": "weekly-menus.json",
+      "entity": "weekly menus"
+    },
+    {
+      "path": "workspace.json",
+      "entity": "workspace"
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "windows": [
+    {
+      "id": "win_sat_am",
+      "dayOfWeek": "saturday",
+      "startHour": 9,
+      "endHour": 12
+    }
+  ]
+}
