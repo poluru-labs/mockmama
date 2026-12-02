@@ -23,6 +23,10 @@
       "entity": "chat sessions"
     },
     {
+      "path": "check-runs.json",
+      "entity": "check runs"
+    },
+    {
       "path": "dashboard-overview.json",
       "entity": "dashboard overview"
     },
@@ -39,12 +43,20 @@
       "entity": "notifications"
     },
     {
+      "path": "policies.json",
+      "entity": "policies"
+    },
+    {
       "path": "pull-requests.json",
       "entity": "pull requests"
     },
     {
       "path": "review-comments.json",
       "entity": "review comments"
+    },
+    {
+      "path": "reviewers.json",
+      "entity": "reviewers"
     },
     {
       "path": "settings.json",

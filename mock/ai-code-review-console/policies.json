@@ -1,0 +1,32 @@
+{
+  "policies": [
+    {
+      "id": "pol_secrets",
+      "name": "No secrets in diffs",
+      "severity": "high",
+      "status": "active",
+      "blocksMerge": true
+    },
+    {
+      "id": "pol_a11y",
+      "name": "Interactive UI needs a name",
+      "severity": "medium",
+      "status": "active",
+      "blocksMerge": false
+    },
+    {
+      "id": "pol_tests",
+      "name": "Behavior changes need a test",
+      "severity": "low",
+      "status": "active",
+      "blocksMerge": false
+    },
+    {
+      "id": "pol_size",
+      "name": "Patches over 400 lines need a split",
+      "severity": "medium",
+      "status": "draft",
+      "blocksMerge": false
+    }
+  ]
+}

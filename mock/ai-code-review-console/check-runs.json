@@ -1,0 +1,32 @@
+{
+  "checkRuns": [
+    {
+      "id": "chk_lint_1842",
+      "pullRequestId": "pr_1842",
+      "name": "lint",
+      "status": "success",
+      "conclusion": "success"
+    },
+    {
+      "id": "chk_test_1855",
+      "pullRequestId": "pr_1855",
+      "name": "unit",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": "chk_policy_1851",
+      "pullRequestId": "pr_1851",
+      "name": "policy",
+      "status": "pending",
+      "conclusion": null
+    },
+    {
+      "id": "chk_build_1860",
+      "pullRequestId": "pr_1860",
+      "name": "docs",
+      "status": "completed",
+      "conclusion": "cancelled"
+    }
+  ]
+}

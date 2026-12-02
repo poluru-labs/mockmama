@@ -1,0 +1,32 @@
+{
+  "reviewers": [
+    {
+      "id": "rev_maya",
+      "userId": "user_diffwise_001",
+      "repoId": "repo_billing",
+      "role": "codeowner",
+      "status": "active"
+    },
+    {
+      "id": "rev_owen",
+      "userId": "user_diffwise_002",
+      "repoId": "repo_storefront",
+      "role": "reviewer",
+      "status": "active"
+    },
+    {
+      "id": "rev_bot",
+      "userId": null,
+      "repoId": "repo_mobile",
+      "role": "automation",
+      "status": "active"
+    },
+    {
+      "id": "rev_guest",
+      "userId": null,
+      "repoId": "repo_docs",
+      "role": "guest",
+      "status": "invited"
+    }
+  ]
+}
