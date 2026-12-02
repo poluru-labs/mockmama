@@ -25,6 +25,11 @@ By participating, you agree to the [Code of Conduct](CODE_OF_CONDUCT.md).
 - Prefer [picsum.photos](https://picsum.photos) seeds for images.
 - Include a few edge states (empty, pending, cancelled, expired) when they help a UI.
 
+### Cross-dataset links
+
+- Maintain [`mock/cross-links.json`](mock/cross-links.json) when you wire records across folders (`from` / `to` with `dataset`, `resource`, `recordId`).
+- `npm run validate` checks that each side resolves to an existing JSON file and record `id`.
+
 ### AI workspace folders
 
 For `mock/ai-*` and similar workspace mocks:
