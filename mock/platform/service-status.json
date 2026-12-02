@@ -1,0 +1,23 @@
+{
+  "services": [
+    {
+      "id": "svc_mock_api",
+      "name": "Mock API",
+      "status": "operational",
+      "latencyP95Ms": 42
+    },
+    {
+      "id": "svc_static_cdn",
+      "name": "Static JSON CDN",
+      "status": "operational",
+      "latencyP95Ms": 18
+    },
+    {
+      "id": "svc_agent_runtime",
+      "name": "Agent runtime (demo)",
+      "status": "maintenance",
+      "latencyP95Ms": null,
+      "windowEndsAt": "2026-03-19T12:00:00.000Z"
+    }
+  ]
+}

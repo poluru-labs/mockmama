@@ -1,0 +1,19 @@
+{
+  "integrations": [
+    {
+      "id": "int_slack",
+      "provider": "slack",
+      "status": "healthy",
+      "lastSyncAt": "2026-03-19T08:00:00.000Z",
+      "errorRate7d": 0.002
+    },
+    {
+      "id": "int_notion",
+      "provider": "notion",
+      "status": "degraded",
+      "lastSyncAt": "2026-03-18T22:15:00.000Z",
+      "errorRate7d": 0.04,
+      "message": "Elevated 429 responses"
+    }
+  ]
+}
