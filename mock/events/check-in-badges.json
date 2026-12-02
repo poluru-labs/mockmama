@@ -1,0 +1,20 @@
+{
+  "badges": [
+    {
+      "id": "badge_attendee_001",
+      "attendeeId": "attendee-001",
+      "eventId": "event-001",
+      "qrPayload": "MM:EVT:attendee-001",
+      "printedAt": "2026-03-19T09:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "id": "badge_attendee_004",
+      "attendeeId": "attendee-004",
+      "eventId": "event-001",
+      "qrPayload": "MM:EVT:attendee-004",
+      "printedAt": null,
+      "status": "pending_print"
+    }
+  ]
+}

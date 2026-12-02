@@ -5,7 +5,8 @@
       "name": "Morgan Ellis",
       "email": "morgan.ellis@example.com",
       "city": "Austin",
-      "ticketIds": ["ticket-001", "ticket-009"]
+      "ticketIds": ["ticket-001", "ticket-009"],
+      "checkInBadgeId": "badge_attendee_001"
     },
     {
       "id": "attendee-002",
