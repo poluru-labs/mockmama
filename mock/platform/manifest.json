@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "description": "Cross-tenant platform fixtures for billing, flags, and integration health.",
+  "files": [
+    { "path": "app.json", "entity": "application metadata" },
+    { "path": "workspace.json", "entity": "workspace" },
+    { "path": "users.json", "entity": "users" },
+    { "path": "navigation.json", "entity": "navigation" },
+    { "path": "settings.json", "entity": "settings" },
+    { "path": "feature-flags.json", "entity": "feature flags" },
+    { "path": "usage-quotas.json", "entity": "usage quotas" },
+    { "path": "integration-health.json", "entity": "integration health" },
+    { "path": "service-status.json", "entity": "service status" }
+  ]
+}

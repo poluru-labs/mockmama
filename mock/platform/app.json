@@ -1,0 +1,8 @@
+{
+  "slug": "platform",
+  "name": "MockMama Platform",
+  "tagline": "Shared tenancy, billing, and feature controls for demos.",
+  "brandColor": "#E50046",
+  "defaultModel": "gpt-4.1-mini",
+  "apiBaseUrl": "http://localhost:3000/api/v1"
+}
