@@ -1,0 +1,32 @@
+{
+  "exports": [
+    {
+      "id": "exp_vendor_pdf",
+      "documentId": "doc_vendor_saas",
+      "format": "pdf",
+      "status": "ready",
+      "createdAt": "2026-11-18T13:05:00.000Z"
+    },
+    {
+      "id": "exp_dpa_docx",
+      "documentId": "doc_dpa",
+      "format": "docx",
+      "status": "queued",
+      "createdAt": "2026-11-18T13:30:00.000Z"
+    },
+    {
+      "id": "exp_nda_pdf",
+      "documentId": "doc_nda",
+      "format": "pdf",
+      "status": "delivered",
+      "createdAt": "2026-11-15T09:10:00.000Z"
+    },
+    {
+      "id": "exp_old",
+      "documentId": "doc_old_order",
+      "format": "pdf",
+      "status": "failed",
+      "createdAt": "2026-02-01T12:05:00.000Z"
+    }
+  ]
+}

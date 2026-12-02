@@ -1,0 +1,36 @@
+{
+  "signatures": [
+    {
+      "id": "sig_vendor_amelia",
+      "documentId": "doc_vendor_saas",
+      "signer": "Amelia Brooks",
+      "email": "amelia.brooks@parchment.example.com",
+      "status": "pending",
+      "order": 1
+    },
+    {
+      "id": "sig_vendor_vendor",
+      "documentId": "doc_vendor_saas",
+      "signer": "Vendor Counsel",
+      "email": "counsel@vendor.example.com",
+      "status": "waiting",
+      "order": 2
+    },
+    {
+      "id": "sig_nda",
+      "documentId": "doc_nda",
+      "signer": "Northwind Legal",
+      "email": "legal@northwind.example.com",
+      "status": "signed",
+      "order": 1
+    },
+    {
+      "id": "sig_old",
+      "documentId": "doc_old_order",
+      "signer": "Finance Ops",
+      "email": "finance.ops@example.com",
+      "status": "void",
+      "order": 1
+    }
+  ]
+}

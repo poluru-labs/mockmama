@@ -43,6 +43,10 @@
       "entity": "documents"
     },
     {
+      "path": "exports.json",
+      "entity": "exports"
+    },
+    {
       "path": "navigation.json",
       "entity": "navigation"
     },
@@ -51,8 +55,16 @@
       "entity": "notifications"
     },
     {
+      "path": "review-queue.json",
+      "entity": "review queue"
+    },
+    {
       "path": "settings.json",
       "entity": "settings"
+    },
+    {
+      "path": "signatures.json",
+      "entity": "signatures"
     },
     {
       "path": "templates.json",

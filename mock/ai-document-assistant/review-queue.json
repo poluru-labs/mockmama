@@ -1,0 +1,32 @@
+{
+  "queue": [
+    {
+      "id": "q_vendor",
+      "documentId": "doc_vendor_saas",
+      "assigneeId": "user_parchment_001",
+      "status": "assigned",
+      "reason": "Liability cap changed"
+    },
+    {
+      "id": "q_dpa",
+      "documentId": "doc_dpa",
+      "assigneeId": "user_parchment_002",
+      "status": "waiting",
+      "reason": "Subprocessor list empty"
+    },
+    {
+      "id": "q_nda",
+      "documentId": "doc_nda",
+      "assigneeId": null,
+      "status": "cleared",
+      "reason": "Signed"
+    },
+    {
+      "id": "q_old",
+      "documentId": "doc_old_order",
+      "assigneeId": null,
+      "status": "cancelled",
+      "reason": "Void document"
+    }
+  ]
+}
