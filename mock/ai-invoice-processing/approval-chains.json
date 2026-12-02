@@ -1,0 +1,13 @@
+{
+  "chains": [
+    {
+      "id": "chain_ap_l2",
+      "name": "AP L2",
+      "steps": [
+        "clerk",
+        "manager",
+        "finance"
+      ]
+    }
+  ]
+}

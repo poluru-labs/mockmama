@@ -1,86 +1,102 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Fixture JSON for AI Invoice Processing \u2014 mirrors agents, dashboard metrics, mock chat behavior, and AP entities (extract, validate, vendor, approval, exceptions).",
   "files": [
     {
-      "path": "app.json",
-      "entity": "application metadata"
-    },
-    {
-      "path": "workspace.json",
-      "entity": "workspace / tenant"
+      "path": "activity.json",
+      "entity": "activity"
     },
     {
       "path": "agents.json",
-      "entity": "AiAgent[] (MOCK_AGENTS)"
+      "entity": "agents"
     },
     {
-      "path": "dashboard-metrics.json",
-      "entity": "dashboard hero metrics"
+      "path": "app.json",
+      "entity": "app"
     },
     {
-      "path": "vendors.json",
-      "entity": "vendor master records"
-    },
-    {
-      "path": "invoices.json",
-      "entity": "inbound invoices"
-    },
-    {
-      "path": "extractions.json",
-      "entity": "OCR field maps (Field Extractor)"
-    },
-    {
-      "path": "validations.json",
-      "entity": "math and PO checks (Total Validator)"
-    },
-    {
-      "path": "vendor-matches.json",
-      "entity": "fuzzy match and duplicates"
+      "path": "approval-chains.json",
+      "entity": "approval chains"
     },
     {
       "path": "approval-routing.json",
-      "entity": "policies and approver chains"
-    },
-    {
-      "path": "exceptions.json",
-      "entity": "rejects and vendor drafts"
-    },
-    {
-      "path": "chat-sessions.json",
-      "entity": "ChatSession samples"
+      "entity": "approval routing"
     },
     {
       "path": "chat-completions.json",
-      "entity": "ChatCompletionRequest/Response per agent category"
+      "entity": "chat completions"
     },
     {
-      "path": "payment-batches.json",
-      "entity": "AP payment batches"
+      "path": "chat-sessions.json",
+      "entity": "chat sessions"
     },
     {
-      "path": "users.json",
-      "entity": "team users"
-    },
-    {
-      "path": "navigation.json",
-      "entity": "primary nav"
-    },
-    {
-      "path": "settings.json",
-      "entity": "workspace settings"
+      "path": "dashboard-metrics.json",
+      "entity": "dashboard metrics"
     },
     {
       "path": "dashboard-overview.json",
-      "entity": "dashboard summary"
+      "entity": "dashboard overview"
     },
     {
-      "path": "activity.json",
-      "entity": "audit activity"
+      "path": "exceptions.json",
+      "entity": "exceptions"
+    },
+    {
+      "path": "extractions.json",
+      "entity": "extractions"
+    },
+    {
+      "path": "invoices.json",
+      "entity": "invoices"
+    },
+    {
+      "path": "navigation.json",
+      "entity": "navigation"
     },
     {
       "path": "notifications.json",
-      "entity": "in-app notifications"
+      "entity": "notifications"
+    },
+    {
+      "path": "payment-batches.json",
+      "entity": "payment batches"
+    },
+    {
+      "path": "payment-runs.json",
+      "entity": "payment runs"
+    },
+    {
+      "path": "settings.json",
+      "entity": "settings"
+    },
+    {
+      "path": "three-way-match.json",
+      "entity": "three way match"
+    },
+    {
+      "path": "users.json",
+      "entity": "users"
+    },
+    {
+      "path": "validations.json",
+      "entity": "validations"
+    },
+    {
+      "path": "vendor-matches.json",
+      "entity": "vendor matches"
+    },
+    {
+      "path": "vendor-onboarding.json",
+      "entity": "vendor onboarding"
+    },
+    {
+      "path": "vendors.json",
+      "entity": "vendors"
+    },
+    {
+      "path": "workspace.json",
+      "entity": "workspace"
     }
   ]
 }

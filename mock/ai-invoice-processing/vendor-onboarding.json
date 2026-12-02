@@ -1,0 +1,10 @@
+{
+  "onboarding": [
+    {
+      "id": "onboard_acme",
+      "vendorName": "ACME Supplies",
+      "w9Received": true,
+      "status": "active"
+    }
+  ]
+}
