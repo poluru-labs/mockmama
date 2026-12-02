@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "user_threadly_001",
+      "name": "Noah Patel",
+      "email": "noah.patel@threadly.example.com",
+      "role": "admin",
+      "avatar": "https://picsum.photos/seed/threadly-u1/200/200",
+      "status": "active"
+    },
+    {
+      "id": "user_threadly_002",
+      "name": "Leah Kim",
+      "email": "leah.kim@threadly.example.com",
+      "role": "member",
+      "avatar": "https://picsum.photos/seed/threadly-u2/200/200",
+      "status": "active"
+    }
+  ]
+}

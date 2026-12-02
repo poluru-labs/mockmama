@@ -1,0 +1,25 @@
+{
+  "sessions": [
+    {
+      "id": "sess_launch",
+      "title": "Summarize launch thread",
+      "updatedAt": "2026-11-18T18:05:00.000Z",
+      "agentId": "agent_summary",
+      "messages": [
+        {
+          "id": "msg_001",
+          "role": "user",
+          "content": "Summarize #launch since Monday.",
+          "createdAt": "2026-11-18T18:02:00.000Z"
+        },
+        {
+          "id": "msg_002",
+          "role": "assistant",
+          "content": "Thread Summarizer \u2014 ship window is Thursday, the badge copy is still open, and one message is flagged.",
+          "createdAt": "2026-11-18T18:05:00.000Z",
+          "model": "gpt-4.1-mini"
+        }
+      ]
+    }
+  ]
+}

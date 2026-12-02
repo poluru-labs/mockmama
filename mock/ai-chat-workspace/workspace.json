@@ -1,0 +1,12 @@
+{
+  "workspace": {
+    "id": "ws_chat_001",
+    "name": "Threadly",
+    "slug": "threadly",
+    "timezone": "America/Chicago",
+    "plan": "team",
+    "seatsUsed": 6,
+    "seatsTotal": 15,
+    "status": "active"
+  }
+}

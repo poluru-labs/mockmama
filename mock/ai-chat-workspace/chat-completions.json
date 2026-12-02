@@ -1,0 +1,31 @@
+{
+  "samplesByCategory": {
+    "summary": {
+      "request": {
+        "agentId": "agent_summary",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Summarize the channel."
+          }
+        ],
+        "model": "gpt-4.1-mini",
+        "stream": false
+      },
+      "response": {
+        "message": {
+          "id": "m1",
+          "role": "assistant",
+          "content": "Thread Summarizer \u2014 two decisions, one unanswered question.",
+          "createdAt": "2026-11-18T18:06:00.000Z",
+          "model": "gpt-4.1-mini"
+        },
+        "usage": {
+          "promptTokens": 16,
+          "completionTokens": 18,
+          "totalTokens": 34
+        }
+      }
+    }
+  }
+}

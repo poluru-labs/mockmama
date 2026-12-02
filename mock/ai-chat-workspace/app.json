@@ -1,0 +1,16 @@
+{
+  "slug": "ai-chat-workspace",
+  "name": "AI Chat Workspace",
+  "tagline": "Keep team chat searchable, calm, and on topic.",
+  "brandColor": "#7C3AED",
+  "defaultModel": "gpt-4.1-mini",
+  "apiBaseUrl": "http://localhost:8080/api/v1",
+  "storageKeys": {
+    "activeAgentId": "threadly:active-agent"
+  },
+  "workspaceId": "ws_chat_001",
+  "features": {
+    "threads": true,
+    "moderation": true
+  }
+}

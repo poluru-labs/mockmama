@@ -1,0 +1,46 @@
+{
+  "agents": [
+    {
+      "id": "agent_summary",
+      "name": "Thread Summarizer",
+      "description": "Rolls a long thread into decisions and open questions.",
+      "model": "gpt-4.1-mini",
+      "status": "active",
+      "category": "summary",
+      "promptVersion": "2026.11.1",
+      "tools": [
+        "thread.summarize",
+        "decision.pull"
+      ],
+      "updatedAt": "2026-11-18T15:10:00.000Z"
+    },
+    {
+      "id": "agent_mod",
+      "name": "Moderation Helper",
+      "description": "Flags messages that break the channel rules.",
+      "model": "gpt-4.1-mini",
+      "status": "active",
+      "category": "moderation",
+      "promptVersion": "2026.09.6",
+      "tools": [
+        "rule.match",
+        "flag.raise"
+      ],
+      "updatedAt": "2026-11-13T12:00:00.000Z"
+    },
+    {
+      "id": "agent_draft",
+      "name": "Reply Drafter",
+      "description": "Suggests a reply in the channel's tone. Paused for tone tuning.",
+      "model": "gpt-4.1-mini",
+      "status": "paused",
+      "category": "draft",
+      "promptVersion": "2026.08.2",
+      "tools": [
+        "reply.draft",
+        "tone.match"
+      ],
+      "updatedAt": "2026-11-02T09:00:00.000Z"
+    }
+  ]
+}
