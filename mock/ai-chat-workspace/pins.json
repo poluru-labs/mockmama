@@ -1,0 +1,28 @@
+{
+  "pins": [
+    {
+      "id": "pin_ship",
+      "channelId": "chan_launch",
+      "messageId": "msg_launch_1",
+      "status": "pinned"
+    },
+    {
+      "id": "pin_a11y",
+      "channelId": "chan_design",
+      "messageId": "msg_design_1",
+      "status": "pinned"
+    },
+    {
+      "id": "pin_badge",
+      "channelId": "chan_launch",
+      "messageId": "msg_launch_2",
+      "status": "unpinned"
+    },
+    {
+      "id": "pin_old",
+      "channelId": "chan_old",
+      "messageId": null,
+      "status": "expired"
+    }
+  ]
+}

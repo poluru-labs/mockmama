@@ -1,0 +1,32 @@
+{
+  "drafts": [
+    {
+      "id": "drf_1",
+      "channelId": "chan_launch",
+      "authorId": "user_threadly_001",
+      "body": "Reminder: freeze is Wednesday 18:00.",
+      "status": "editing"
+    },
+    {
+      "id": "drf_2",
+      "channelId": "chan_design",
+      "authorId": "user_threadly_002",
+      "body": "I can pair on the empty state tomorrow.",
+      "status": "scheduled"
+    },
+    {
+      "id": "drf_3",
+      "channelId": "chan_incidents",
+      "authorId": "user_threadly_001",
+      "body": "",
+      "status": "empty"
+    },
+    {
+      "id": "drf_4",
+      "channelId": "chan_social",
+      "authorId": "user_threadly_002",
+      "body": "Discarded reply.",
+      "status": "discarded"
+    }
+  ]
+}

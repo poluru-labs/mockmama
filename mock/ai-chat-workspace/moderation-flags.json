@@ -1,0 +1,32 @@
+{
+  "flags": [
+    {
+      "id": "flag_social",
+      "messageId": "msg_flagged",
+      "rule": "no-external-links",
+      "status": "open",
+      "reporterId": "user_threadly_001"
+    },
+    {
+      "id": "flag_reviewed",
+      "messageId": "msg_launch_2",
+      "rule": "off-topic",
+      "status": "dismissed",
+      "reporterId": "user_threadly_002"
+    },
+    {
+      "id": "flag_deleted",
+      "messageId": "msg_deleted",
+      "rule": "sensitive-data",
+      "status": "actioned",
+      "reporterId": "user_threadly_001"
+    },
+    {
+      "id": "flag_old",
+      "messageId": null,
+      "rule": "spam",
+      "status": "expired",
+      "reporterId": "user_threadly_002"
+    }
+  ]
+}
