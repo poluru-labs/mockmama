@@ -1,0 +1,10 @@
+{
+  "records": [
+    {
+      "id": "consent_rec_001",
+      "meetingId": "mtg_q2_roadmap",
+      "recordingAllowed": true,
+      "capturedAt": "2026-03-19T14:00:00.000Z"
+    }
+  ]
+}

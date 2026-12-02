@@ -1,0 +1,10 @@
+{
+  "stats": [
+    {
+      "id": "stat_q2_roadmap",
+      "meetingId": "mtg_q2_roadmap",
+      "speakerEmail": "alex@example.com",
+      "talkTimeSec": 420
+    }
+  ]
+}

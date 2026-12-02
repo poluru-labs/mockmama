@@ -1,82 +1,98 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Fixture JSON for AI Meeting Notes.",
   "files": [
     {
-      "path": "app.json",
-      "entity": "metadata"
+      "path": "action-items.json",
+      "entity": "action items"
     },
     {
-      "path": "workspace.json",
-      "entity": "workspace / tenant"
+      "path": "activity.json",
+      "entity": "activity"
     },
     {
       "path": "agents.json",
       "entity": "agents"
     },
     {
-      "path": "dashboard-metrics.json",
-      "entity": "metrics"
-    },
-    {
-      "path": "meetings.json",
-      "entity": "meetings"
-    },
-    {
-      "path": "live-summaries.json",
-      "entity": "live summary"
-    },
-    {
-      "path": "action-items.json",
-      "entity": "actions"
-    },
-    {
-      "path": "decisions.json",
-      "entity": "decisions"
+      "path": "app.json",
+      "entity": "app"
     },
     {
       "path": "calendar-sync.json",
-      "entity": "calendar"
+      "entity": "calendar sync"
     },
     {
-      "path": "recaps.json",
-      "entity": "recaps"
+      "path": "chat-completions.json",
+      "entity": "chat completions"
     },
     {
       "path": "chat-sessions.json",
       "entity": "chat sessions"
     },
     {
-      "path": "chat-completions.json",
-      "entity": "completions"
+      "path": "consent-records.json",
+      "entity": "consent records"
     },
     {
-      "path": "transcript-chunks.json",
-      "entity": "transcript segments"
-    },
-    {
-      "path": "users.json",
-      "entity": "team users"
-    },
-    {
-      "path": "navigation.json",
-      "entity": "primary nav"
-    },
-    {
-      "path": "settings.json",
-      "entity": "workspace settings"
+      "path": "dashboard-metrics.json",
+      "entity": "dashboard metrics"
     },
     {
       "path": "dashboard-overview.json",
-      "entity": "dashboard summary"
+      "entity": "dashboard overview"
     },
     {
-      "path": "activity.json",
-      "entity": "audit activity"
+      "path": "decisions.json",
+      "entity": "decisions"
+    },
+    {
+      "path": "live-summaries.json",
+      "entity": "live summaries"
+    },
+    {
+      "path": "meeting-exports.json",
+      "entity": "meeting exports"
+    },
+    {
+      "path": "meetings.json",
+      "entity": "meetings"
+    },
+    {
+      "path": "navigation.json",
+      "entity": "navigation"
     },
     {
       "path": "notifications.json",
-      "entity": "in-app notifications"
+      "entity": "notifications"
+    },
+    {
+      "path": "recaps.json",
+      "entity": "recaps"
+    },
+    {
+      "path": "settings.json",
+      "entity": "settings"
+    },
+    {
+      "path": "speaker-stats.json",
+      "entity": "speaker stats"
+    },
+    {
+      "path": "transcript-chunks.json",
+      "entity": "transcript chunks"
+    },
+    {
+      "path": "transcript-search.json",
+      "entity": "transcript search"
+    },
+    {
+      "path": "users.json",
+      "entity": "users"
+    },
+    {
+      "path": "workspace.json",
+      "entity": "workspace"
     }
   ]
 }
