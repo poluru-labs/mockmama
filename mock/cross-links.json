@@ -1,0 +1,74 @@
+{
+  "links": [
+    {
+      "id": "lnk_support_ecom_order",
+      "label": "Order referenced in support ticket",
+      "from": {
+        "dataset": "ai-customer-support-console",
+        "resource": "tickets",
+        "recordId": "tkt_48102"
+      },
+      "to": {
+        "dataset": "ecommerce",
+        "resource": "orders",
+        "recordId": "ord-10041"
+      }
+    },
+    {
+      "id": "lnk_event_attendee_ticket",
+      "label": "Attendee ticket purchase",
+      "from": {
+        "dataset": "events",
+        "resource": "attendees",
+        "recordId": "attendee-001"
+      },
+      "to": {
+        "dataset": "events",
+        "resource": "tickets",
+        "recordId": "ticket-001"
+      }
+    },
+    {
+      "id": "lnk_meeting_task",
+      "label": "Action item exported to tasks",
+      "from": {
+        "dataset": "ai-meeting-notes",
+        "resource": "action-items",
+        "recordId": "act_export_spec"
+      },
+      "to": {
+        "dataset": "tasks",
+        "resource": "tasks",
+        "recordId": "task-001"
+      }
+    },
+    {
+      "id": "lnk_course_learning",
+      "label": "Published course enrollment",
+      "from": {
+        "dataset": "ai-course-creator",
+        "resource": "courses",
+        "recordId": "crs_data_literacy_101"
+      },
+      "to": {
+        "dataset": "learning",
+        "resource": "enrollments",
+        "recordId": "enrollment-001"
+      }
+    },
+    {
+      "id": "lnk_receipt_finance",
+      "label": "Receipt matched to finance bill",
+      "from": {
+        "dataset": "ai-receipt-organizer",
+        "resource": "receipts",
+        "recordId": "rcp_cafe_8842"
+      },
+      "to": {
+        "dataset": "finance",
+        "resource": "bills",
+        "recordId": "bill-002"
+      }
+    }
+  ]
+}
