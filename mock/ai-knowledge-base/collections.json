@@ -1,0 +1,34 @@
+{
+  "collections": [
+    {
+      "id": "col_new_hire",
+      "name": "New hire week",
+      "articleIds": [
+        "art_onboarding_path"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "col_support_week",
+      "name": "Support on-call",
+      "articleIds": [
+        "art_refund_macro"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "col_a11y",
+      "name": "Accessibility bar",
+      "articleIds": [
+        "art_palette_a11y"
+      ],
+      "status": "in_review"
+    },
+    {
+      "id": "col_empty",
+      "name": "Vendor security",
+      "articleIds": [],
+      "status": "empty"
+    }
+  ]
+}

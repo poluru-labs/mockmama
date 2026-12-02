@@ -27,8 +27,20 @@
       "entity": "chat sessions"
     },
     {
+      "path": "collections.json",
+      "entity": "collections"
+    },
+    {
       "path": "dashboard-overview.json",
       "entity": "dashboard overview"
+    },
+    {
+      "path": "feedback.json",
+      "entity": "feedback"
+    },
+    {
+      "path": "gaps.json",
+      "entity": "gaps"
     },
     {
       "path": "navigation.json",

@@ -1,0 +1,32 @@
+{
+  "gaps": [
+    {
+      "id": "gap_visa",
+      "question": "Which visa letter template do we send?",
+      "status": "open",
+      "asks": 14,
+      "suggestedSpaceId": "space_people"
+    },
+    {
+      "id": "gap_tax",
+      "question": "Where is the 2025 expense policy?",
+      "status": "assigned",
+      "asks": 6,
+      "suggestedSpaceId": "space_people"
+    },
+    {
+      "id": "gap_palette",
+      "question": "How do we test palette focus order?",
+      "status": "answered",
+      "asks": 3,
+      "suggestedSpaceId": "space_product"
+    },
+    {
+      "id": "gap_dup",
+      "question": "Refund macro wording",
+      "status": "duplicate",
+      "asks": 2,
+      "suggestedSpaceId": "space_support"
+    }
+  ]
+}

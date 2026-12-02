@@ -1,0 +1,32 @@
+{
+  "feedback": [
+    {
+      "id": "fb_001",
+      "articleId": "art_onboarding_path",
+      "rating": "helpful",
+      "status": "recorded",
+      "comment": "Link to the course worked."
+    },
+    {
+      "id": "fb_002",
+      "articleId": "art_palette_a11y",
+      "rating": "outdated",
+      "status": "open",
+      "comment": "Screenshot is from the old palette."
+    },
+    {
+      "id": "fb_003",
+      "articleId": "art_refund_macro",
+      "rating": "unclear",
+      "status": "triage",
+      "comment": "Does this cover partial refunds?"
+    },
+    {
+      "id": "fb_004",
+      "articleId": "art_old_launch",
+      "rating": "not_helpful",
+      "status": "dismissed",
+      "comment": "Article is archived."
+    }
+  ]
+}
