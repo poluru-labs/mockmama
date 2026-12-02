@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "user_slotline_001",
+      "name": "Elena Vasquez",
+      "email": "elena.vasquez@slotline.example.com",
+      "role": "admin",
+      "avatar": "https://picsum.photos/seed/slotline-u1/200/200",
+      "status": "active"
+    },
+    {
+      "id": "user_slotline_002",
+      "name": "Chris Adeyemi",
+      "email": "chris.adeyemi@slotline.example.com",
+      "role": "member",
+      "avatar": "https://picsum.photos/seed/slotline-u2/200/200",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "samplesByCategory": {
+    "schedule": {
+      "request": {
+        "agentId": "agent_schedule",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Propose a focus-safe slot."
+          }
+        ],
+        "model": "gpt-4.1-mini",
+        "stream": false
+      },
+      "response": {
+        "message": {
+          "id": "m1",
+          "role": "assistant",
+          "content": "Scheduler \u2014 one open slot, one conflict with a hold.",
+          "createdAt": "2026-11-18T14:42:00.000Z",
+          "model": "gpt-4.1-mini"
+        },
+        "usage": {
+          "promptTokens": 18,
+          "completionTokens": 20,
+          "totalTokens": 38
+        }
+      }
+    }
+  }
+}

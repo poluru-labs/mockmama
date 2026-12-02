@@ -1,0 +1,9 @@
+{
+  "settings": {
+    "workspaceId": "ws_calendar_001",
+    "branding": {
+      "logoUrl": "https://picsum.photos/seed/slotline-logo/320/80",
+      "accentColor": "#C2410C"
+    }
+  }
+}

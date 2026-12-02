@@ -1,0 +1,46 @@
+{
+  "agents": [
+    {
+      "id": "agent_schedule",
+      "name": "Scheduler",
+      "description": "Finds a time that respects focus blocks and time zones.",
+      "model": "gpt-4.1-mini",
+      "status": "active",
+      "category": "schedule",
+      "promptVersion": "2026.11.1",
+      "tools": [
+        "slot.search",
+        "tz.convert"
+      ],
+      "updatedAt": "2026-11-18T13:00:00.000Z"
+    },
+    {
+      "id": "agent_conflict",
+      "name": "Conflict Resolver",
+      "description": "Proposes which meeting should move when two holds overlap.",
+      "model": "gpt-4.1-mini",
+      "status": "active",
+      "category": "conflicts",
+      "promptVersion": "2026.10.3",
+      "tools": [
+        "overlap.detect",
+        "move.propose"
+      ],
+      "updatedAt": "2026-11-18T09:20:00.000Z"
+    },
+    {
+      "id": "agent_brief",
+      "name": "Prep Brief",
+      "description": "Drafts a short brief before a linked meeting. Still in trial.",
+      "model": "gpt-4.1-mini",
+      "status": "draft",
+      "category": "brief",
+      "promptVersion": "2026.11.0-rc",
+      "tools": [
+        "agenda.draft",
+        "notes.link"
+      ],
+      "updatedAt": "2026-11-14T17:00:00.000Z"
+    }
+  ]
+}

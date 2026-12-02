@@ -1,0 +1,16 @@
+{
+  "slug": "ai-calendar-assistant",
+  "name": "AI Calendar Assistant",
+  "tagline": "Protect focus time and settle scheduling conflicts.",
+  "brandColor": "#C2410C",
+  "defaultModel": "gpt-4.1-mini",
+  "apiBaseUrl": "http://localhost:8080/api/v1",
+  "storageKeys": {
+    "activeAgentId": "slotline:active-agent"
+  },
+  "workspaceId": "ws_calendar_001",
+  "features": {
+    "focusBlocks": true,
+    "conflictResolve": true
+  }
+}

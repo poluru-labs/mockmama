@@ -1,0 +1,25 @@
+{
+  "sessions": [
+    {
+      "id": "sess_q2",
+      "title": "Place the Q2 roadmap review",
+      "updatedAt": "2026-11-18T14:40:00.000Z",
+      "agentId": "agent_schedule",
+      "messages": [
+        {
+          "id": "msg_001",
+          "role": "user",
+          "content": "Find 45 minutes for the Q2 roadmap review next Tuesday.",
+          "createdAt": "2026-11-18T14:38:00.000Z"
+        },
+        {
+          "id": "msg_002",
+          "role": "assistant",
+          "content": "Scheduler \u2014 Tuesday 10:00 America/Chicago is open and links to meeting mtg_q2_roadmap.",
+          "createdAt": "2026-11-18T14:40:00.000Z",
+          "model": "gpt-4.1-mini"
+        }
+      ]
+    }
+  ]
+}
