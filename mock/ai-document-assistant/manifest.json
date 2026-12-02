@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Fixture JSON for AI Document Assistant.",
   "files": [
     {
@@ -33,6 +33,10 @@
     {
       "path": "comparisons.json",
       "entity": "comparisons"
+    },
+    {
+      "path": "dashboard-metrics.json",
+      "entity": "dashboard metrics"
     },
     {
       "path": "dashboard-overview.json",

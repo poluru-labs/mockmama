@@ -1,0 +1,29 @@
+{
+  "metrics": [
+    {
+      "label": "In review",
+      "value": "2",
+      "hint": "Documents"
+    },
+    {
+      "label": "Waiting to sign",
+      "value": "2",
+      "hint": "Signers"
+    },
+    {
+      "label": "Material redlines",
+      "value": "1",
+      "hint": "Since yesterday"
+    },
+    {
+      "label": "Exports failed",
+      "value": "1",
+      "hint": "Needs a retry"
+    },
+    {
+      "label": "Fixtures",
+      "value": "1.1",
+      "hint": "Dataset"
+    }
+  ]
+}
