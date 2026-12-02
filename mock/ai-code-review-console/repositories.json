@@ -1,0 +1,36 @@
+{
+  "repositories": [
+    {
+      "id": "repo_storefront",
+      "name": "storefront",
+      "defaultBranch": "main",
+      "visibility": "private",
+      "status": "active",
+      "openPullRequests": 2
+    },
+    {
+      "id": "repo_billing",
+      "name": "billing-api",
+      "defaultBranch": "main",
+      "visibility": "private",
+      "status": "active",
+      "openPullRequests": 1
+    },
+    {
+      "id": "repo_mobile",
+      "name": "mobile-trips",
+      "defaultBranch": "develop",
+      "visibility": "internal",
+      "status": "active",
+      "openPullRequests": 1
+    },
+    {
+      "id": "repo_docs",
+      "name": "handbook",
+      "defaultBranch": "main",
+      "visibility": "internal",
+      "status": "archived",
+      "openPullRequests": 0
+    }
+  ]
+}

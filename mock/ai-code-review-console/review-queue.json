@@ -1,0 +1,32 @@
+{
+  "queue": [
+    {
+      "id": "q_1842",
+      "pullRequestId": "pr_1842",
+      "assigneeId": "user_diffwise_001",
+      "status": "assigned",
+      "sla": "4h"
+    },
+    {
+      "id": "q_1855",
+      "pullRequestId": "pr_1855",
+      "assigneeId": "user_diffwise_001",
+      "status": "waiting",
+      "sla": "1h"
+    },
+    {
+      "id": "q_1851",
+      "pullRequestId": "pr_1851",
+      "assigneeId": null,
+      "status": "snoozed",
+      "sla": "1d"
+    },
+    {
+      "id": "q_1860",
+      "pullRequestId": "pr_1860",
+      "assigneeId": null,
+      "status": "cleared",
+      "sla": null
+    }
+  ]
+}

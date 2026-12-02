@@ -1,0 +1,40 @@
+{
+  "suggestions": [
+    {
+      "id": "sug_homepage_wireframe",
+      "pullRequestId": "pr_1842",
+      "findingId": "find_a11y_1842",
+      "taskId": "task-002",
+      "status": "open",
+      "title": "Add an accessible name to the empty state",
+      "patch": "aria-label=\"No commands yet\""
+    },
+    {
+      "id": "sug_redact_payload",
+      "pullRequestId": "pr_1855",
+      "findingId": "find_secret_1855",
+      "taskId": null,
+      "status": "accepted",
+      "title": "Redact token fields before logging",
+      "patch": "logger.debug(redact(payload))"
+    },
+    {
+      "id": "sug_retry_test",
+      "pullRequestId": "pr_1848",
+      "findingId": "find_test_1848",
+      "taskId": null,
+      "status": "applied",
+      "title": "Cover the second webhook retry",
+      "patch": "it('retries once', ...)"
+    },
+    {
+      "id": "sug_split_cache",
+      "pullRequestId": "pr_1851",
+      "findingId": "find_size_1851",
+      "taskId": null,
+      "status": "dismissed",
+      "title": "Split the cache draft",
+      "patch": null
+    }
+  ]
+}

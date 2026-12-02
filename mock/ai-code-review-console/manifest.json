@@ -51,8 +51,16 @@
       "entity": "pull requests"
     },
     {
+      "path": "repositories.json",
+      "entity": "repositories"
+    },
+    {
       "path": "review-comments.json",
       "entity": "review comments"
+    },
+    {
+      "path": "review-queue.json",
+      "entity": "review queue"
     },
     {
       "path": "reviewers.json",
@@ -61,6 +69,10 @@
     {
       "path": "settings.json",
       "entity": "settings"
+    },
+    {
+      "path": "suggestions.json",
+      "entity": "suggestions"
     },
     {
       "path": "users.json",
