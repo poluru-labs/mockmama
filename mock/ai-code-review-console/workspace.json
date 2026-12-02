@@ -1,0 +1,12 @@
+{
+  "workspace": {
+    "id": "ws_code_review_001",
+    "name": "Diffwise",
+    "slug": "diffwise",
+    "timezone": "America/Chicago",
+    "plan": "team",
+    "seatsUsed": 6,
+    "seatsTotal": 15,
+    "status": "active"
+  }
+}

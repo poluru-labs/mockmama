@@ -1,0 +1,31 @@
+{
+  "samplesByCategory": {
+    "summary": {
+      "request": {
+        "agentId": "agent_diff",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Summarize the open pull request."
+          }
+        ],
+        "model": "gpt-4.1-mini",
+        "stream": false
+      },
+      "response": {
+        "message": {
+          "id": "m1",
+          "role": "assistant",
+          "content": "Diff Explainer \u2014 three hunks, one accessibility finding, no policy block.",
+          "createdAt": "2026-11-18T16:12:00.000Z",
+          "model": "gpt-4.1-mini"
+        },
+        "usage": {
+          "promptTokens": 32,
+          "completionTokens": 28,
+          "totalTokens": 60
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "ai-code-review-console",
+  "name": "AI Code Review Console",
+  "tagline": "Catch risky diffs before they merge.",
+  "brandColor": "#2563EB",
+  "defaultModel": "gpt-4.1-mini",
+  "apiBaseUrl": "http://localhost:8080/api/v1",
+  "storageKeys": {
+    "activeAgentId": "diffwise:active-agent"
+  },
+  "workspaceId": "ws_code_review_001",
+  "features": {
+    "policyChecks": true,
+    "suggestionApply": true
+  }
+}

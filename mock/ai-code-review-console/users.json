@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "user_diffwise_001",
+      "name": "Maya Chen",
+      "email": "maya.chen@diffwise.example.com",
+      "role": "admin",
+      "avatar": "https://picsum.photos/seed/diffwise-u1/200/200",
+      "status": "active"
+    },
+    {
+      "id": "user_diffwise_002",
+      "name": "Owen Blake",
+      "email": "owen.blake@diffwise.example.com",
+      "role": "member",
+      "avatar": "https://picsum.photos/seed/diffwise-u2/200/200",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "sessions": [
+    {
+      "id": "sess_pr_1842",
+      "title": "Explain storefront nav PR",
+      "updatedAt": "2026-11-18T16:10:00.000Z",
+      "agentId": "agent_diff",
+      "messages": [
+        {
+          "id": "msg_001",
+          "role": "user",
+          "content": "What does PR 1842 change for keyboard users?",
+          "createdAt": "2026-11-18T16:08:00.000Z"
+        },
+        {
+          "id": "msg_002",
+          "role": "assistant",
+          "content": "Diff Explainer \u2014 PR 1842 adds a skip link and fixes focus order in the command palette. One finding is still open on the empty state.",
+          "createdAt": "2026-11-18T16:10:00.000Z",
+          "model": "gpt-4.1-mini"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "agents": [
+    {
+      "id": "agent_diff",
+      "name": "Diff Explainer",
+      "description": "Summarizes what a pull request changes and who it affects.",
+      "model": "gpt-4.1-mini",
+      "status": "active",
+      "category": "summary",
+      "promptVersion": "2026.11.1",
+      "tools": [
+        "diff.summarize",
+        "hunk.rank"
+      ],
+      "updatedAt": "2026-11-18T14:00:00.000Z"
+    },
+    {
+      "id": "agent_policy",
+      "name": "Policy Checker",
+      "description": "Flags secrets, license drift, and oversized patches.",
+      "model": "gpt-4.1-mini",
+      "status": "active",
+      "category": "policy",
+      "promptVersion": "2026.10.4",
+      "tools": [
+        "secret.scan",
+        "license.check"
+      ],
+      "updatedAt": "2026-11-18T12:00:00.000Z"
+    },
+    {
+      "id": "agent_suggest",
+      "name": "Patch Suggester",
+      "description": "Drafts small, reviewable fixes for findings.",
+      "model": "gpt-4.1-mini",
+      "status": "active",
+      "category": "suggest",
+      "promptVersion": "2026.11.0",
+      "tools": [
+        "patch.draft",
+        "test.hint"
+      ],
+      "updatedAt": "2026-11-17T16:30:00.000Z"
+    },
+    {
+      "id": "agent_security",
+      "name": "Security Reviewer",
+      "description": "Looks for auth and injection risks. Paused while the rubric is retuned.",
+      "model": "gpt-4.1-mini",
+      "status": "paused",
+      "category": "security",
+      "promptVersion": "2026.09.2",
+      "tools": [
+        "auth.trace",
+        "injection.scan"
+      ],
+      "updatedAt": "2026-11-12T09:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "settings": {
+    "workspaceId": "ws_code_review_001",
+    "branding": {
+      "logoUrl": "https://picsum.photos/seed/diffwise-logo/320/80",
+      "accentColor": "#2563EB"
+    }
+  }
+}
