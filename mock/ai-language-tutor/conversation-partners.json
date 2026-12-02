@@ -1,0 +1,10 @@
+{
+  "partners": [
+    {
+      "id": "partner_casual",
+      "name": "Casual chat",
+      "topic": "travel",
+      "difficulty": "medium"
+    }
+  ]
+}
